@@ -1,5 +1,7 @@
 # `gln`'s `Seed.Claim` and `NoRingIdentity` Are Logically Equivalent: Public Lean 4.34.1 Proof and Bidirectional Live Transport
 
+**Zenodo Archive (v1.0.0):** [`10.5281/zenodo.25853302`](https://doi.org/10.5281/zenodo.25853302)
+
 This repository gives a public, self-contained, `leanchecker`-verified Lean 4.34.1 proof that the two independent 4-cycle crossing bottlenecks in [`constantterm/gln`](https://github.com/constantterm/gln) (commit `9924a353b78b2920c20fdf585ae0e302d6206451`) — `GaussianFoundations.Seed.Claim` (`GaussianModel/Foundations/PlanarCrossing/`, 12,551 LOC) and `AbcFoundations.NoRingIdentity` (`AbcConjecture/Foundations/DiagonalArgument/`, ~29.5K LOC) — are **logically equivalent** without using either library's proof of either statement, and wires that equivalence live into `gln@9924a353` in **both directions**. It also verifies that `gln`'s `RingIdentity.lean` is **identical up to renaming** to `DyadicFourCycleTable.lean` in [`AndrewVSutherland/alpoge-anon-claude`](https://github.com/AndrewVSutherland/alpoge-anon-claude) (`d4095ece`), establishing that `AbcFoundations.NoRingIdentity` is that release's `DyadicCycleLowerBound`.
 
 > **Scope — What This Does and Does Not Show:**
