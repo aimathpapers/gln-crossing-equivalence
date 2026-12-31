@@ -1,0 +1,12 @@
+# COMPLETE INDEPENDENT KERNEL REPLAY LOG
+# Timestamp (UTC): 2026-12-30T12:36:17Z
+# Host: Darwin MacBook-Air-3.localdomain 25.6.0 Darwin Kernel Version 25.6.0: Fri Jul 31 19:16:20 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T8142 arm64
+# Lean: Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+# Command: lake env leanchecker -v --fresh Unification
+---
+replaying Unification with --fresh
+real 115.75
+user 107.88
+sys 4.02
+---
+EXIT_CODE=0

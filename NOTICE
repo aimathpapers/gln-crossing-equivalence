@@ -1,0 +1,41 @@
+gln-crossing-equivalence
+========================
+
+Original Lean transport proofs, standalone unification proofs, verification scripts,
+audits, and documentation in this repository are licensed under the Apache License,
+Version 2.0 (see LICENSE).
+
+Third-Party Notices and Attribution
+-----------------------------------
+
+1. constantterm/gln (commit 9924a353b78b2920c20fdf585ae0e302d6206451)
+   https://github.com/constantterm/gln
+   Licensed under the Apache License, Version 2.0.
+   - `lean_unification/Unification/Defs.lean` (Sections 1-3) reproduces verbatim the
+     declaration definitions from:
+       * `GaussianModel/Foundations/PlanarCrossing/Defs.lean`
+       * `AbcConjecture/Foundations/Statement/RingIdentity.lean`
+       * `AbcConjecture/Foundations/DiagonalArgument/RatedStatements.lean`
+     (verified via `lean_unification/logs/gln_defs_diff.log`).
+   - `gln_wiring_check/`, `gln_model_consumer_check/`, and `gln_reverse_transport_check/`
+     do not redistribute upstream `gln` proof trees; their `setup_from_gln.sh` scripts
+     fetch upstream `constantterm/gln` at commit `9924a353b78b2920c20fdf585ae0e302d6206451`
+     directly and wire our transport modules against it.
+
+2. Alpöge–Anonymous–Claude Lean proofs: readable edition
+   https://github.com/AndrewVSutherland/alpoge-anon-claude
+   (commit d4095ece07abc1a29b3b774a14932f72dc158b13)
+   Licensed under the Apache License, Version 2.0.
+   Original source (archives in original/, Lean code in projects/, statements/):
+     Copyright 2026 Levent Alpöge
+   Readable edition (renaming, edits, directory layout, tools, explorer/, further/):
+     Copyright 2026 Andrew V. Sutherland
+   - `audits/alpoge_ringidentity_diff.log` contains unified diffs and identifier
+     renaming mappings quoting lines from
+     `projects/*/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean`
+     and `names/renames.tsv` for cross-repository comparison with `gln`'s
+     `AbcConjecture/Foundations/Statement/RingIdentity.lean`.
+
+3. Mathlib4 (commit d13f23b723b8a846827a245b89c10fc7d3f11612)
+   https://github.com/leanprover-community/mathlib4
+   Licensed under the Apache License, Version 2.0. Not redistributed here; fetched by Lake.

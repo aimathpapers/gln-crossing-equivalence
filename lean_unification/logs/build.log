@@ -1,0 +1,114 @@
+# COMPLETE FROM-ZERO BUILD LOG (no cached project .olean files; pre-built Mathlib read-only)
+# Timestamp (UTC): 2026-12-30T12:35:32Z
+# Host: Darwin MacBook-Air-3.localdomain 25.6.0 Darwin Kernel Version 25.6.0: Fri Jul 31 19:16:20 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T8142 arm64
+# Lean: Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+# Lake: Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+# gln commit: 9924a353b78b2920c20fdf585ae0e302d6206451
+# Mathlib rev: d13f23b723b8a846827a245b89c10fc7d3f11612
+# Command: lake build Unification Unification.AxiomCheck
+---
+✔ [2167/2173] Built Unification.Defs (5.5s)
+✔ [2168/2173] Built Unification.ApproximateSpans (1.7s)
+✔ [2169/2173] Built Unification.CollapseRatedCrossing (1.0s)
+⚠ [2170/2173] Built Unification.ThreeWayEquiv (9.0s)
+warning: Unification/ThreeWayEquiv.lean:534:28: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:534:40: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:534:52: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:534:64: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:534:76: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:536:28: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:536:40: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:536:52: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:536:64: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:536:76: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:538:26: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:538:38: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:538:50: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:538:62: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:541:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:541:36: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:541:48: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:545:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:545:34: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:550:20: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:735:57: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [termOf, RingTerm.value, hb, ↓reduceIte, zero_div]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Unification/ThreeWayEquiv.lean:735:67: This simp argument is unused:
+  zero_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [termOf, RingTerm.value, hb, ↓reduceIte, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Unification/ThreeWayEquiv.lean:903:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:904:73: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:905:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:906:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Unification/ThreeWayEquiv.lean:910:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:969:40: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:970:40: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:1032:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:1036:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:1037:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Unification/ThreeWayEquiv.lean:1097:39: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:1108:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Unification/ThreeWayEquiv.lean:1114:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:1185:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:1128:12: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Unification/ThreeWayEquiv.lean:1580:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:1582:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:1583:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:1589:53: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:2007:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:2008:50: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:2009:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:2014:61: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:2019:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:2073:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: Unification/ThreeWayEquiv.lean:2216:42: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: Unification/ThreeWayEquiv.lean:2221:53: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [2171/2173] Built Unification (1.2s)
+ℹ [2173/2173] Built Unification.AxiomCheck (1.2s)
+info: Unification/AxiomCheck.lean:13:0: 'GaussianFoundations.Seed.rounds_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Unification/AxiomCheck.lean:14:0: 'GaussianFoundations.Seed.ofInt_mem_of_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Unification/AxiomCheck.lean:15:0: 'Unification.not_ratedCrossingExpansion_of_seedClaim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Unification/AxiomCheck.lean:16:0: 'Unification.seedClaim_iff_noRingIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Unification/AxiomCheck.lean:17:0: 'Unification.seedClaim_iff_noModOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Unification/AxiomCheck.lean:18:0: 'Unification.noRingIdentity_iff_noModOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Unification/AxiomCheck.lean:19:0: 'Unification.hasModSpec4_implies_noModOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Unification/AxiomCheck.lean:20:0: 'Unification.modularFlat_refutes_at_b8' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Unification/AxiomCheck.lean:21:0: 'Unification.modularFlat_not_modLe_at_b8' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Unification/AxiomCheck.lean:22:0: 'Unification.modularFlat_implies_seedClaim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Unification/AxiomCheck.lean:23:0: 'Unification.modularFlat_implies_not_ratedCrossingExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Unification/AxiomCheck.lean:24:0: 'Unification.wq_flat_threshold_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2173 jobs).
+---
+EXIT_CODE=0

@@ -1,0 +1,10 @@
+import AbcConjecture.Foundations.DiagonalArgument
+import AbcConjecture.Foundations.DownstreamCheck
+
+#print axioms GaussianFoundations.Seed.claim
+#print axioms Unification.seedClaim_iff_noRingIdentity
+#print axioms Unification.not_ratedCrossingExpansion_of_seedClaim
+#print axioms AbcFoundations.Diagonal.noRingIdentity
+#print axioms AbcFoundations.Diagonal.not_ratedCrossingExpansion
+#print axioms AbcFoundations.DownstreamCheck.uses_noRingIdentity
+#print axioms AbcFoundations.DownstreamCheck.uses_not_ratedCrossingExpansion

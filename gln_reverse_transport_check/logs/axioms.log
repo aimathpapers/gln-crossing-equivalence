@@ -1,0 +1,10 @@
+# COMPLETE REVERSE-TRANSPORT AXIOM AUDIT LOG
+# Timestamp (UTC): 2026-12-31T00:15:44Z
+# Lean: Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+# Command: printf 'import ReverseTransportCheck\n#print axioms AbcFoundations.Diagonal.noRingIdentity\n#print axioms Unification.seedClaim_iff_noRingIdentity\n#print axioms ReverseTransportCheck.seedClaim_from_original_diagonal\n' | lake -f lakefile_reverse.toml env lean --stdin
+---
+'AbcFoundations.Diagonal.noRingIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unification.seedClaim_iff_noRingIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReverseTransportCheck.seedClaim_from_original_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+---
+EXIT_CODE=0

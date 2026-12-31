@@ -1,0 +1,9 @@
+.lake/
+*.olean
+*.ilean
+*.trace
+*.hash
+.DS_Store
+__pycache__/
+*.pyc
+gln_upstream_tmp/

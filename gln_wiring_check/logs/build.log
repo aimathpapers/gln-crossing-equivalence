@@ -1,0 +1,141 @@
+# COMPLETE FROM-ZERO BUILD LOG (all 86 project files built from scratch; pre-built Mathlib read-only)
+# Timestamp (UTC): 2026-12-30T12:38:36Z
+# Host: Darwin MacBook-Air-3.localdomain 25.6.0 Darwin Kernel Version 25.6.0: Fri Jul 31 19:16:20 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T8142 arm64
+# Lean: Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+# Lake: Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+# gln commit: 9924a353b78b2920c20fdf585ae0e302d6206451
+# Mathlib rev: d13f23b723b8a846827a245b89c10fc7d3f11612
+# Command: lake build AbcConjecture.Foundations.DiagonalArgument AbcConjecture.Foundations.DownstreamCheck AbcConjecture.Foundations.AxiomAudit
+---
+✔ [8924/9009] Built AbcConjecture.Foundations.Statement.RingIdentity (9.7s)
+✔ [8925/9009] Built GaussianModel.Foundations.PlanarCrossing.Defs (10s)
+✔ [8926/9009] Built GaussianModel.Foundations.PlanarCrossing.SortingNetworks.BatcherBitonic (10s)
+✔ [8927/9009] Built AbcConjecture.Foundations.DiagonalArgument.RatedStatements (2.3s)
+✔ [8928/9009] Built GaussianModel.Foundations.PlanarCrossing.PlaneGraphs (4.6s)
+✔ [8929/9009] Built GaussianModel.Foundations.PlanarCrossing.Trees.NetworksOnWirings (4.6s)
+✔ [8930/9009] Built GaussianModel.Foundations.PlanarCrossing.ApproximateSpans (4.0s)
+✔ [8931/9009] Built GaussianModel.Foundations.PlanarCrossing.CompressionStatements (7.7s)
+✔ [8932/9009] Built GaussianModel.Foundations.PlanarCrossing.Division.Defs (7.6s)
+✔ [8933/9009] Built GaussianModel.Foundations.PlanarCrossing.Machines (7.9s)
+✔ [8934/9009] Built GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.Basic (7.9s)
+✔ [8935/9009] Built Unification.TwoErrorBridge (8.3s)
+✔ [8936/9009] Built GaussianModel.Foundations.PlanarCrossing.Trees.CrossingHypothesis (15s)
+✔ [8937/9009] Built GaussianModel.Foundations.PlanarCrossing.Division.EdgeIncidenceWire (13s)
+✔ [8938/9009] Built GaussianModel.Foundations.PlanarCrossing.Cut.Relabelling (12s)
+✔ [8939/9009] Built GaussianModel.Foundations.PlanarCrossing.RibbonCutting.Codes (13s)
+✔ [8940/9009] Built GaussianModel.Foundations.PlanarCrossing.RibbonCutting.Glue (13s)
+✔ [8941/9009] Built GaussianModel.Foundations.PlanarCrossing.Drawing.Basic (13s)
+✔ [8942/9009] Built GaussianModel.Foundations.PlanarCrossing.Compression.FrameSums (13s)
+✔ [8943/9009] Built GaussianModel.Foundations.PlanarCrossing.Trees.PlaneTreesDigits (15s)
+✔ [8944/9009] Built GaussianModel.Foundations.PlanarCrossing.Division.Stage (17s)
+✔ [8945/9009] Built GaussianModel.Foundations.PlanarCrossing.Surface.FillingIncidence (10s)
+✔ [8946/9009] Built GaussianModel.Foundations.PlanarCrossing.PlaneNetworks (20s)
+✔ [8947/9009] Built GaussianModel.Foundations.PlanarCrossing.Circuit.Frame (11s)
+✔ [8948/9009] Built GaussianModel.Foundations.PlanarCrossing.Packing.Line (11s)
+✔ [8949/9009] Built GaussianModel.Foundations.PlanarCrossing.SortingNetworks.RoutingMachine (11s)
+✔ [8950/9009] Built GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.SpanningTreeTour (12s)
+✔ [8951/9009] Built GaussianModel.Foundations.PlanarCrossing.Circuit.PropertyCircuits (13s)
+✔ [8952/9009] Built GaussianModel.Foundations.PlanarCrossing.Cut.Tilings (13s)
+✔ [8953/9009] Built GaussianModel.Foundations.PlanarCrossing.Cut.UncountedShapes (12s)
+✔ [8954/9009] Built Unification.CollapseRatedCrossing (18s)
+✔ [8955/9009] Built GaussianModel.Foundations.PlanarCrossing.Trees.Moves (20s)
+✔ [8956/9009] Built GaussianModel.Foundations.PlanarCrossing.RibbonCutting.Words (14s)
+✔ [8957/9009] Built GaussianModel.Foundations.PlanarCrossing.Drawing.Contraction (13s)
+✔ [8958/9009] Built GaussianModel.Foundations.PlanarCrossing.Drawing.VertexSplitting (13s)
+✔ [8959/9009] Built GaussianModel.Foundations.PlanarCrossing.Drawing.Sums (13s)
+✔ [8960/9009] Built GaussianModel.Foundations.PlanarCrossing.Circuit.PlaneNetworks (14s)
+✔ [8961/9009] Built GaussianModel.Foundations.PlanarCrossing.Compression.Digits (17s)
+✔ [8962/9009] Built GaussianModel.Foundations.PlanarCrossing.Division.Ranks (15s)
+✔ [8963/9009] Built GaussianModel.Foundations.PlanarCrossing.UniversalSystem.LookupChain (13s)
+✔ [8964/9009] Built GaussianModel.Foundations.PlanarCrossing.Division.Euler (18s)
+✔ [8965/9009] Built GaussianModel.Foundations.PlanarCrossing.Surface.Fillings (13s)
+✔ [8966/9009] Built GaussianModel.Foundations.PlanarCrossing.Circuit.Grid (15s)
+✔ [8967/9009] Built GaussianModel.Foundations.PlanarCrossing.Packing.State (14s)
+✔ [8968/9009] Built GaussianModel.Foundations.PlanarCrossing.Packing.Words (15s)
+✔ [8969/9009] Built GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.Nested (16s)
+✔ [8970/9009] Built GaussianModel.Foundations.PlanarCrossing.Circuit.Logic (17s)
+✔ [8971/9009] Built GaussianModel.Foundations.PlanarCrossing.Cut.Shapes (15s)
+✔ [8972/9009] Built GaussianModel.Foundations.PlanarCrossing.RibbonCutting.System (18s)
+✔ [8973/9009] Built GaussianModel.Foundations.PlanarCrossing.Trees.PatchesWiringsGrids (18s)
+✔ [8974/9009] Built GaussianModel.Foundations.PlanarCrossing.Drawing.Arrays (18s)
+✔ [8975/9009] Built GaussianModel.Foundations.PlanarCrossing.UniversalSystem.System (17s)
+✔ [8976/9009] Built GaussianModel.Foundations.PlanarCrossing.Division.Pieces (17s)
+✔ [8977/9009] Built GaussianModel.Foundations.PlanarCrossing.Surface.Main (19s)
+✔ [8978/9009] Built GaussianModel.Foundations.PlanarCrossing.Packing.Bounds (19s)
+✔ [8979/9009] Built GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.SimpleGraphs (19s)
+✔ [8980/9009] Built GaussianModel.Foundations.PlanarCrossing.Compression.InductionStep (30s)
+✔ [8981/9009] Built GaussianModel.Foundations.PlanarCrossing.Circuit.Arithmetic (19s)
+✔ [8982/9009] Built GaussianModel.Foundations.PlanarCrossing.Cut.Count (18s)
+✔ [8983/9009] Built GaussianModel.Foundations.PlanarCrossing.UniversalSystem.Runs (16s)
+✔ [8984/9009] Built GaussianModel.Foundations.PlanarCrossing.Trees.PlanarNetworks (20s)
+⚠ [8985/9009] Built Unification.SeedEquivNoRing (42s)
+warning: Unification/SeedEquivNoRing.lean:529:28: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:529:40: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:529:52: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:529:64: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:529:76: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:531:28: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:531:40: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:531:52: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:531:64: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:531:76: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/SeedEquivNoRing.lean:533:26: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:533:38: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:533:50: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:533:62: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/SeedEquivNoRing.lean:536:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:536:36: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:536:48: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/SeedEquivNoRing.lean:540:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:540:34: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/SeedEquivNoRing.lean:545:20: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/SeedEquivNoRing.lean:730:57: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [termOf, RingTerm.value, hb, ↓reduceIte, zero_div]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Unification/SeedEquivNoRing.lean:730:67: This simp argument is unused:
+  zero_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [termOf, RingTerm.value, hb, ↓reduceIte, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8986/9009] Built GaussianModel.Foundations.PlanarCrossing.Drawing.DrawnNetworksGadget (20s)
+✔ [8987/9009] Built GaussianModel.Foundations.PlanarCrossing.Division.Main (18s)
+✔ [8988/9009] Built GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.Soundness (15s)
+✔ [8989/9009] Built GaussianModel.Foundations.PlanarCrossing.Packing.RoutingMachine (18s)
+✔ [8990/9009] Built GaussianModel.Foundations.PlanarCrossing.Cut.Main (13s)
+✔ [8991/9009] Built GaussianModel.Foundations.PlanarCrossing.Compression.Main (18s)
+✔ [8992/9009] Built GaussianModel.Foundations.PlanarCrossing.UniversalSystem.Description (16s)
+✔ [8993/9009] Built GaussianModel.Foundations.PlanarCrossing.Trees.Main (16s)
+✔ [8994/9009] Built GaussianModel.Foundations.PlanarCrossing.Circuit.Part01 (19s)
+✔ [8995/9009] Built GaussianModel.Foundations.PlanarCrossing.Drawing.TagSubstitution (15s)
+✔ [8996/9009] Built GaussianModel.Foundations.PlanarCrossing.Packing.Value (13s)
+✔ [8997/9009] Built GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.Main (16s)
+✔ [8998/9009] Built GaussianModel.Foundations.PlanarCrossing.Compression.Diagonal (14s)
+✔ [8999/9009] Built GaussianModel.Foundations.PlanarCrossing.Drawing.Main (14s)
+✔ [9000/9009] Built GaussianModel.Foundations.PlanarCrossing.RibbonCutting.PolynomialCircuit (20s)
+✔ [9001/9009] Built GaussianModel.Foundations.PlanarCrossing.Circuit.Main (23s)
+✔ [9002/9009] Built GaussianModel.Foundations.PlanarCrossing.UniversalSystem.Main (26s)
+✔ [9003/9009] Built GaussianModel.Foundations.PlanarCrossing.Packing.Main (20s)
+✔ [9004/9009] Built GaussianModel.Foundations.PlanarCrossing.SortingNetworks.Main (30s)
+✔ [9005/9009] Built GaussianModel.Foundations.PlanarCrossing.RibbonCutting.Main (18s)
+✔ [9006/9009] Built GaussianModel.Foundations.PlanarCrossing.Main (4.8s)
+✔ [9007/9009] Built AbcConjecture.Foundations.DiagonalArgument (4.7s)
+✔ [9008/9009] Built AbcConjecture.Foundations.DownstreamCheck (4.7s)
+ℹ [9009/9009] Built AbcConjecture.Foundations.AxiomAudit (4.6s)
+info: AbcConjecture/Foundations/AxiomAudit.lean:4:0: 'GaussianFoundations.Seed.claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcConjecture/Foundations/AxiomAudit.lean:5:0: 'Unification.seedClaim_iff_noRingIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcConjecture/Foundations/AxiomAudit.lean:6:0: 'Unification.not_ratedCrossingExpansion_of_seedClaim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcConjecture/Foundations/AxiomAudit.lean:7:0: 'AbcFoundations.Diagonal.noRingIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcConjecture/Foundations/AxiomAudit.lean:8:0: 'AbcFoundations.Diagonal.not_ratedCrossingExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcConjecture/Foundations/AxiomAudit.lean:9:0: 'AbcFoundations.DownstreamCheck.uses_noRingIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbcConjecture/Foundations/AxiomAudit.lean:10:0: 'AbcFoundations.DownstreamCheck.uses_not_ratedCrossingExpansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (9009 jobs).
+---
+EXIT_CODE=0

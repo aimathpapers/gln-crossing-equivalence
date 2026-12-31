@@ -1,0 +1,566 @@
+# COMPLETE REVERSE-TRANSPORT BUILD LOG (ORIGINAL DiagonalArgument.lean -> GaussianFoundations.Seed.Claim)
+# Timestamp (UTC): 2026-12-31T00:08:28Z
+# Host: Darwin MacBook-Air-3.localdomain 25.6.0 Darwin Kernel Version 25.6.0: Fri Jul 31 19:16:20 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T8142 arm64
+# Lean: Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+# Lake: Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+# gln commit: 9924a353b78b2920c20fdf585ae0e302d6206451
+# Mathlib rev: d13f23b723b8a846827a245b89c10fc7d3f11612
+# PlanarCrossing/Main.lean present?: NO
+# git diff on tracked gln .lean files: 0 bytes
+# Command: lake -f lakefile_reverse.toml --offline build ReverseTransportCheck
+---
+✔ [8924/9272] Built AbcConjecture.Preliminaries.Tensor.FieldOfTwoElements.Crossing (2.7s)
+✔ [8925/9272] Built AbcConjecture.Preliminaries.Tensor.SpectralPoints.Defs (3.1s)
+✔ [8926/9272] Built AbcConjecture.Preliminaries.Tensor.SpectralPoints.ConeDuality (3.9s)
+⚠ [8927/9272] Built AbcConjecture.Preliminaries.Tensor.ParityComputable.TernaryConstraints (1.6s)
+warning: AbcConjecture/Preliminaries/Tensor/ParityComputable/TernaryConstraints.lean:26:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [8928/9272] Built AbcConjecture.Preliminaries.Tensor.ParityComputable.RingSystems (1.3s)
+⚠ [8929/9272] Built AbcConjecture.Preliminaries.Tensor.SpectralPoints.Gauges (2.6s)
+warning: AbcConjecture/Preliminaries/Tensor/SpectralPoints/Gauges.lean:150:55: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [8930/9272] Built AbcConjecture.Preliminaries.Tensor.Plane.Convexity (6.6s)
+warning: AbcConjecture/Preliminaries/Tensor/Plane/Convexity.lean:244:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [8931/9272] Built AbcConjecture.Preliminaries.Tensor.SortingNetworks.WeightedConstraints (1.4s)
+✔ [8932/9272] Built AbcConjecture.Preliminaries.Tensor.SpectralPoints.Metric (1.6s)
+✔ [8933/9272] Built AbcConjecture.Preliminaries.Tensor.SortingNetworks.WeightedNetworks (1.5s)
+✔ [8934/9272] Built AbcConjecture.Preliminaries.Tensor.SpectralPoints.OnePointExtension (1.7s)
+✔ [8935/9272] Built AbcConjecture.Foundations.Models.Tensor (10s)
+✔ [8936/9272] Built AbcConjecture.Foundations.Spectral.Degeneration.Interpolation (10s)
+✔ [8937/9272] Built AbcConjecture.Preliminaries.Tensor.SortingNetworks.Statements (1.7s)
+✔ [8938/9272] Built AbcConjecture.Preliminaries.Tensor.SortingNetworks.UniformFamilies (1.8s)
+✔ [8939/9272] Built AbcConjecture.Foundations.Statement.RingIdentity (11s)
+✔ [8940/9272] Built AbcConjecture.Preliminaries.Tensor.SpectralPoints.ThreePoints (1.8s)
+✔ [8941/9272] Built AbcConjecture.Preliminaries.Tensor.SpectralPoints.WalshHadamard (2.1s)
+✔ [8942/9272] Built AbcConjecture.Foundations.Spectral.RatedClass.NumericalEstimates (11s)
+✔ [8943/9272] Built AbcConjecture.Preliminaries.Tensor.SortingNetworks.NormalizedStates (2.5s)
+✔ [8944/9272] Built AbcConjecture.Preliminaries.Tensor.SpectralPoints.Degeneration (1.9s)
+⚠ [8945/9272] Built AbcConjecture.Preliminaries.Tensor.SpectralPoints.BitonicSortingNetwork (3.9s)
+warning: AbcConjecture/Preliminaries/Tensor/SpectralPoints/BitonicSortingNetwork.lean:75:47: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AbcConjecture/Preliminaries/Tensor/SpectralPoints/BitonicSortingNetwork.lean:78:42: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [8946/9272] Built AbcConjecture.Foundations.Models.LiouvilleClasses (4.5s)
+✔ [8947/9272] Built AbcConjecture.Foundations.Spectral.Tensor.Tables (5.2s)
+✔ [8948/9272] Built AbcConjecture.Foundations.Spectral.Preorder.Onset (5.5s)
+✔ [8949/9272] Built AbcConjecture.Foundations.Spectral.Degeneration.Algebra (4.9s)
+✔ [8950/9272] Built AbcConjecture.Foundations.DiagonalArgument.RatedStatements (4.3s)
+✔ [8951/9272] Built AbcConjecture.Preliminaries.Tensor.SpectralPoints.RoutingNetwork (2.8s)
+⚠ [8952/9272] Built AbcConjecture.Preliminaries.Tensor.SpectralPoints.RandomExtension (2.9s)
+warning: AbcConjecture/Preliminaries/Tensor/SpectralPoints/RandomExtension.lean:49:27: `if_true` has been deprecated: Use `ite_true` instead
+warning: AbcConjecture/Preliminaries/Tensor/SpectralPoints/RandomExtension.lean:101:20: `if_false` has been deprecated: Use `ite_false` instead
+warning: AbcConjecture/Preliminaries/Tensor/SpectralPoints/RandomExtension.lean:104:15: `if_true` has been deprecated: Use `ite_true` instead
+✔ [8953/9272] Built AbcConjecture.Preliminaries.Tensor.SortingNetworks.StarMove (1.9s)
+⚠ [8954/9272] Built AbcConjecture.Preliminaries.Tensor.Plane.CrossingUnitTensors (18s)
+warning: AbcConjecture/Preliminaries/Tensor/Plane/CrossingUnitTensors.lean:70:88: `if_true` has been deprecated: Use `ite_true` instead
+warning: AbcConjecture/Preliminaries/Tensor/Plane/CrossingUnitTensors.lean:82:48: `MvPolynomial.coeff_add` has been deprecated: Use `AddMonoidAlgebra.coeff_add` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] (x y : AddMonoidAlgebra R M), (x + y).coeff = x.coeff + y.coeff
+instead of
+  ∀ {R : Type u} {σ : Type u_1} [inst : CommSemiring R] (m : σ →₀ ℕ) (p q : MvPolynomial σ R),
+    (p + q).coeff m = p.coeff m + q.coeff m
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_add` to `AddMonoidAlgebra.coeff_add x`).
+warning: AbcConjecture/Preliminaries/Tensor/Plane/CrossingUnitTensors.lean:84:30: `MvPolynomial.monomial_mul` has been deprecated: Use `MvPolynomial.monomial_mul_monomial` instead
+warning: AbcConjecture/Preliminaries/Tensor/Plane/CrossingUnitTensors.lean:89:4: `Finsupp.mapDomain_notin_range` has been deprecated: Use `Finsupp.mapDomain_of_notMem_range` instead
+warning: AbcConjecture/Preliminaries/Tensor/Plane/CrossingUnitTensors.lean:135:48: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AbcConjecture/Preliminaries/Tensor/Plane/CrossingUnitTensors.lean:148:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AbcConjecture/Preliminaries/Tensor/Plane/CrossingUnitTensors.lean:208:18: `if_false` has been deprecated: Use `ite_false` instead
+✔ [8955/9272] Built AbcConjecture.Preliminaries.Tensor.SortingNetworks.RoutingStep (1.8s)
+✔ [8956/9272] Built GaussianModel.Foundations.PlanarCrossing.Defs (18s)
+✔ [8957/9272] Built AbcConjecture.Foundations.Spectral.ArrayDefs (4.2s)
+✔ [8958/9272] Built AbcConjecture.Foundations.Spectral.Tensor.DirectSum (4.3s)
+✔ [8959/9272] Built AbcConjecture.Foundations.Spectral.Tensor.Teleportation (4.4s)
+✔ [8960/9272] Built AbcConjecture.Foundations.DiagonalArgument.Weights (4.3s)
+⚠ [8961/9272] Built AbcConjecture.Preliminaries.Tensor.SpectralPoints.Identities (3.9s)
+warning: AbcConjecture/Preliminaries/Tensor/SpectralPoints/Identities.lean:57:13: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [8962/9272] Built AbcConjecture.Preliminaries.Tensor.SortingNetworks.CoverTowers (2.4s)
+✔ [8963/9272] Built AbcConjecture.Foundations.Spectral.Routing.CayleyExpander (5.1s)
+✔ [8964/9272] Built AbcConjecture.Foundations.Spectral.RingIdentity.BinaryNormalForm (5.0s)
+✔ [8965/9272] Built AbcConjecture.Foundations.Spectral.Array.SiteWords (3.7s)
+✔ [8966/9272] Built AbcConjecture.Foundations.Spectral.RotatedGrid.Cells (4.1s)
+⚠ [8967/9272] Built AbcConjecture.Preliminaries.Tensor.SpectralMetrics.UnitTensorValue (3.0s)
+warning: AbcConjecture/Preliminaries/Tensor/SpectralMetrics/UnitTensorValue.lean:113:31: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif true then a else b) = a
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif true then a else b) = a
+warning: AbcConjecture/Preliminaries/Tensor/SpectralMetrics/UnitTensorValue.lean:113:42: `cond_false` has been deprecated: Use `Bool.cond_false` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif false then a else b) = b
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif false then a else b) = b
+✔ [8968/9272] Built AbcConjecture.Foundations.Spectral.Tensor.SubringRestriction (3.0s)
+✔ [8969/9272] Built AbcConjecture.Foundations.DiagonalArgument.Indicators (3.2s)
+✔ [8970/9272] Built GaussianModel.Foundations.PlanarCrossing.ApproximateSpans (6.1s)
+✔ [8971/9272] Built AbcConjecture.Preliminaries.Tensor.SpectralMetrics.Saturation (1.9s)
+✔ [8972/9272] Built AbcConjecture.Foundations.Spectral.RotatedGrid.Joints (3.6s)
+⚠ [8973/9272] Built AbcConjecture.Foundations.DiagonalArgument.Nets.Defs (3.1s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Nets/Defs.lean:21:11: Definition `AbcFoundations.Diagonal.Val.fin` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+✔ [8974/9272] Built AbcConjecture.Preliminaries.Tensor.Plane.TreeOrNormedPlane (1.0s)
+✔ [8975/9272] Built AbcConjecture.Foundations.Spectral.Tensor (3.8s)
+✔ [8976/9272] Built AbcConjecture.Foundations.DiagonalArgument.WeightAlgebraDigits (5.1s)
+✔ [8977/9272] Built Unification.TwoErrorBridge (5.7s)
+✔ [8978/9272] Built AbcConjecture.Foundations.DiagonalArgument.Nets.Calculus.Factors (4.4s)
+✔ [8979/9272] Built AbcConjecture.Foundations.Spectral.RotatedGrid (5.0s)
+✔ [8980/9272] Built AbcConjecture.Foundations.Spectral.Degeneration.TensorPower (5.3s)
+✔ [8981/9272] Built AbcConjecture.Foundations.Spectral.Preorder.BoundedDenominator (5.4s)
+✔ [8982/9272] Built AbcConjecture.Foundations.Spectral.Degeneration.Tables (5.5s)
+✔ [8983/9272] Built AbcConjecture.Foundations.Spectral.Routing.UnitTensorImage (5.7s)
+✔ [8984/9272] Built AbcConjecture.Foundations.Spectral.Gauge.WireCoding (5.8s)
+✔ [8985/9272] Built AbcConjecture.Foundations.Spectral.PlacedFunctional.TensorRelations (4.8s)
+✔ [8986/9272] Built AbcConjecture.Foundations.DiagonalArgument.WeightNormAntitone (4.3s)
+✔ [8987/9272] Built AbcConjecture.Foundations.DiagonalArgument.ExpansionStep.DroppedParts (4.5s)
+✔ [8988/9272] Built AbcConjecture.Foundations.DiagonalArgument.ExpansionStep.RankBounds (5.3s)
+⚠ [8989/9272] Built AbcConjecture.Preliminaries.Tensor.Plane.Euclidean (10s)
+warning: AbcConjecture/Preliminaries/Tensor/Plane/Euclidean.lean:225:20: This simp argument is unused:
+  Set.mem_ofPred_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Eight] at this ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8990/9272] Built AbcConjecture.Foundations.Spectral.WireImages.WireSystems (4.8s)
+⚠ [8991/9272] Built AbcConjecture.Foundations.DiagonalArgument.Nets.Calculus (5.2s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus.lean:201:12: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Nets/Calculus.lean:203:2: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+✔ [8992/9272] Built AbcConjecture.Foundations.Spectral.Preorder.WeightedApproximation (5.3s)
+✔ [8993/9272] Built AbcConjecture.Foundations.Spectral.PlacedFunctional.SpectralPoint (4.8s)
+✔ [8994/9272] Built AbcConjecture.Preliminaries.Tensor.Plane.BalancedNetworks (3.5s)
+✔ [8995/9272] Built AbcConjecture.Foundations.DiagonalArgument.ExpansionStep (4.0s)
+✔ [8996/9272] Built Unification.CollapseRatedCrossing (9.5s)
+✔ [8997/9272] Built AbcConjecture.Foundations.Spectral.WireImages.Square (4.0s)
+✔ [8998/9272] Built AbcConjecture.Foundations.Spectral.Preorder.Sign (5.8s)
+✔ [8999/9272] Built AbcConjecture.Foundations.Spectral.RingIdentity.Terms (5.8s)
+⚠ [9000/9272] Built AbcConjecture.Preliminaries.Tensor.FiniteFieldNets.BitVariables (2.4s)
+warning: AbcConjecture/Preliminaries/Tensor/FiniteFieldNets/BitVariables.lean:21:11: Definition `RankBalancing.Val.i1` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: AbcConjecture/Preliminaries/Tensor/FiniteFieldNets/BitVariables.lean:21:11: Definition `RankBalancing.Val.i2` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+✔ [9001/9272] Built AbcConjecture.Foundations.Spectral.Preorder.Digits (6.1s)
+✔ [9002/9272] Built AbcConjecture.Foundations.Spectral.WireImages.Grid (7.5s)
+✔ [9003/9272] Built AbcConjecture.Foundations.Spectral.WireImages.Block (7.6s)
+✔ [9004/9272] Built AbcConjecture.Foundations.DiagonalArgument.Nets.CoverCalculus (7.6s)
+✔ [9005/9272] Built AbcConjecture.Preliminaries.Tensor.CatZero.CrossPolytopeFlat (4.2s)
+✔ [9006/9272] Built AbcConjecture.Foundations.Spectral.Extension.SpectralPoint (3.2s)
+⚠ [9007/9272] Built AbcConjecture.Preliminaries.Tensor.FiniteFieldNets.Basic (2.3s)
+warning: AbcConjecture/Preliminaries/Tensor/FiniteFieldNets/Basic.lean:18:0: automatically included section variable(s) unused in theorem `RankBalancing.rk_lt`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AbcConjecture/Preliminaries/Tensor/FiniteFieldNets/Basic.lean:20:0: automatically included section variable(s) unused in theorem `RankBalancing.rk_inj`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9008/9272] Built AbcConjecture.Foundations.Spectral.PlacedFunctional (7.7s)
+✔ [9009/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rewriting.Flags (4.9s)
+✔ [9010/9272] Built AbcConjecture.Foundations.DiagonalArgument.Expansion.HeavyUseCount (5.3s)
+✔ [9011/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rewriting.Pushforward (5.1s)
+✔ [9012/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.BlockWords (5.9s)
+✔ [9013/9272] Built AbcConjecture.Foundations.Spectral.RingIdentity.UnitTensorImageWire (4.8s)
+✔ [9014/9272] Built AbcConjecture.Preliminaries.Tensor.FiniteFieldNets.Statements (2.2s)
+✔ [9015/9272] Built AbcConjecture.Foundations.Spectral.WireImages.SingleSite (6.3s)
+✔ [9016/9272] Built AbcConjecture.Foundations.Spectral.Preorder.Construction (6.2s)
+✔ [9017/9272] Built AbcConjecture.Foundations.DiagonalArgument.Nets.Consistency (6.8s)
+✔ [9018/9272] Built AbcConjecture.Foundations.Spectral.Routing.TreeMetricCuts (5.3s)
+✔ [9019/9272] Built AbcConjecture.Foundations.Spectral.Degeneration (5.4s)
+✔ [9020/9272] Built AbcConjecture.Foundations.Spectral.Array.Basic (6.4s)
+✔ [9021/9272] Built AbcConjecture.Foundations.Spectral.Extension.RandomPoints (5.9s)
+✔ [9022/9272] Built AbcConjecture.Foundations.Spectral.CrossingIdentity (5.3s)
+✔ [9023/9272] Built AbcConjecture.Foundations.Spectral.Extension.Duality (6.2s)
+✔ [9024/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rewriting.TransferMatrices (5.7s)
+✔ [9025/9272] Built AbcConjecture.Foundations.Spectral.ChainRule.StrassenDegeneration (4.8s)
+✔ [9026/9272] Built AbcConjecture.Foundations.Spectral.ChainRule.Slices (4.5s)
+⚠ [9027/9272] Built AbcConjecture.Preliminaries.Tensor.FiniteFieldNets.Balancing (8.7s)
+warning: AbcConjecture/Preliminaries/Tensor/FiniteFieldNets/Balancing.lean:12:0: automatically included section variable(s) unused in theorem `RankBalancing.lazy`:
+  [Val]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Val] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9028/9272] Built AbcConjecture.Foundations.Spectral.Extension (4.5s)
+✔ [9029/9272] Built AbcConjecture.Foundations.Spectral.Array.Expansion (5.7s)
+✔ [9030/9272] Built AbcConjecture.Foundations.Spectral.Preorder (7.1s)
+⚠ [9031/9272] Built Unification.SeedEquivNoRing (18s)
+warning: Unification/SeedEquivNoRing.lean:529:28: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:529:40: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:529:52: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:529:64: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:529:76: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:531:28: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:531:40: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:531:52: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:531:64: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:531:76: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/SeedEquivNoRing.lean:533:26: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:533:38: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:533:50: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:533:62: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/SeedEquivNoRing.lean:536:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:536:36: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:536:48: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/SeedEquivNoRing.lean:540:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: Unification/SeedEquivNoRing.lean:540:34: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/SeedEquivNoRing.lean:545:20: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: Unification/SeedEquivNoRing.lean:730:57: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [termOf, RingTerm.value, hb, ↓reduceIte, zero_div]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Unification/SeedEquivNoRing.lean:730:67: This simp argument is unused:
+  zero_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [termOf, RingTerm.value, hb, ↓reduceIte, zero_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9032/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rewriting (7.3s)
+✔ [9033/9272] Built AbcConjecture.Foundations.Spectral.ChainRule (4.0s)
+⚠ [9034/9272] Built AbcConjecture.Foundations.DiagonalArgument.Nets.UniversalNet (10s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean:140:80: `if_true` has been deprecated: Use `ite_true` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Nets/UniversalNet.lean:140:89: `if_false` has been deprecated: Use `ite_false` instead
+⚠ [9035/9272] Built AbcConjecture.Foundations.Spectral.Array (4.0s)
+warning: AbcConjecture/Foundations/Spectral/Array.lean:27:0: automatically included section variable(s) unused in theorem `AbcFoundations.SpectralArray.lanes_eq_sum_rest`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AbcConjecture/Foundations/Spectral/Array.lean:30:0: automatically included section variable(s) unused in theorem `AbcFoundations.SpectralArray.rest_congr`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AbcConjecture/Foundations/Spectral/Array.lean:41:0: automatically included section variable(s) unused in theorem `AbcFoundations.SpectralArray.exists_coarse_subst`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: AbcConjecture/Foundations/Spectral/Array.lean:42:12: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9036/9272] Built AbcConjecture.Foundations.Spectral.Flats.Germ (4.0s)
+✔ [9037/9272] Built AbcConjecture.Foundations.Spectral.PreorderDuality.Words (4.8s)
+✔ [9038/9272] Built AbcConjecture.Foundations.Spectral.ExtensionModOne.Words (4.9s)
+✔ [9039/9272] Built AbcConjecture.Foundations.Spectral.Gauge.RestrictionSums (5.1s)
+✔ [9040/9272] Built AbcConjecture.Foundations.DiagonalArgument.Expansion (4.4s)
+✔ [9041/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Conclusion.RankBound (4.5s)
+⚠ [9042/9272] Built AbcConjecture.Foundations.DiagonalArgument.Nets.Arithmetic (4.6s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Nets/Arithmetic.lean:183:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [9043/9272] Built AbcConjecture.Foundations.Spectral.Flats (3.9s)
+✔ [9044/9272] Built AbcConjecture.Foundations.Spectral.WireImages (5.5s)
+✔ [9045/9272] Built AbcConjecture.Foundations.Spectral.Gauge.BlockProductOrdering (4.4s)
+✔ [9046/9272] Built AbcConjecture.Foundations.Spectral.PreorderDuality.DirectSum (5.5s)
+✔ [9047/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InductiveStep.TwoExpansions (4.6s)
+✔ [9048/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Parameters.BinaryLogarithms (5.3s)
+✔ [9049/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.SurvivingTerms.Classes (5.6s)
+✔ [9050/9272] Built AbcConjecture.Foundations.Spectral.Blowup.Geodesic (5.9s)
+✔ [9051/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.ClosStages.PromiseTests (6.0s)
+⚠ [9052/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.PairConditions (6.0s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/PairConditions.lean:47:13: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/PairConditions.lean:47:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+✔ [9053/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.Placement.Gathering (7.3s)
+✔ [9054/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.IndexFunctions (6.0s)
+✔ [9055/9272] Built AbcConjecture.Foundations.DiagonalArgument.Nets.Size.AdderTreeThermometerCode (6.2s)
+✔ [9056/9272] Built AbcConjecture.Foundations.Spectral.Gauge (5.9s)
+✔ [9057/9272] Built AbcConjecture.Foundations.Spectral.ExtensionModOne.Descent (6.4s)
+✔ [9058/9272] Built AbcConjecture.Foundations.Spectral.PreorderDuality.Duality (5.4s)
+✔ [9059/9272] Built AbcConjecture.Foundations.Spectral.Blowup.Cone (5.4s)
+✔ [9060/9272] Built AbcConjecture.Foundations.Spectral.Blowup.FlatStrip (5.7s)
+✔ [9061/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.ClosStages.SortedPairing (6.2s)
+✔ [9062/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.Dealing.Composition (6.1s)
+✔ [9063/9272] Built AbcConjecture.Foundations.DiagonalArgument.Nets.Size.ButterflySum (6.0s)
+✔ [9064/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.Cycles (8.7s)
+⚠ [9065/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.StableSort (9.2s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/StableSort.lean:145:142: `cond_true` has been deprecated: Use `Bool.cond_true` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u} {a b : α}, (bif true then a else b) = a
+instead of
+  ∀ {α : Sort u_1} (a b : α), (bif true then a else b) = a
+✔ [9066/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.CountingObservablesBits (6.7s)
+✔ [9067/9272] Built AbcConjecture.Foundations.Spectral.PreorderDuality (4.0s)
+⚠ [9068/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.Programs (6.9s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Splitting/Programs.lean:119:43: `if_true` has been deprecated: Use `ite_true` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Splitting/Programs.lean:145:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: AbcConjecture/Foundations/DiagonalArgument/Splitting/Programs.lean:174:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Splitting/Programs.lean:193:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Splitting/Programs.lean:201:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Splitting/Programs.lean:201:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Splitting/Programs.lean:207:65: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [9069/9272] Built AbcConjecture.Foundations.DiagonalArgument.Windows.ComputedFunctions (6.3s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Windows/ComputedFunctions.lean:109:42: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Windows/ComputedFunctions.lean:109:69: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [9070/9272] Built AbcConjecture.Foundations.Spectral.RatedClass.Words (7.6s)
+⚠ [9071/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.Concentrator (12s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Concentrator.lean:220:88: This simp argument is unused:
+  Nat.succ_le_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [m, o.le, o, o.not_ge]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9072/9272] Built AbcConjecture.Foundations.Spectral.Blowup.HalfPlane (6.2s)
+✔ [9073/9272] Built AbcConjecture.Foundations.DiagonalArgument.Nets.Size (6.1s)
+✔ [9074/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.ClosStages.StageConditions (5.4s)
+✔ [9075/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.ClosStages.MatchingTwoColoring (6.3s)
+✔ [9076/9272] Built AbcConjecture.Foundations.Spectral.Routing.Permutation (5.4s)
+✔ [9077/9272] Built AbcConjecture.Foundations.Spectral.RingIdentity.Words (6.3s)
+✔ [9078/9272] Built AbcConjecture.Foundations.Spectral.ExtensionModOne.SumBound (5.9s)
+✔ [9079/9272] Built AbcConjecture.Foundations.DiagonalArgument.Windows.Evaluator.Control (5.3s)
+✔ [9080/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.Transfer.Node (8.7s)
+✔ [9081/9272] Built AbcConjecture.Foundations.Spectral.Blowup (5.2s)
+✔ [9082/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.States (7.7s)
+✔ [9083/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.Defs.Faces (4.6s)
+✔ [9084/9272] Built AbcConjecture.Foundations.DiagonalArgument.Windows.PieceSystems.Packing (7.7s)
+✔ [9085/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.FourWordCrossing.Defs (4.6s)
+✔ [9086/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.RemovalExchange.IterationNets (5.4s)
+✔ [9087/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.CrossingRouterGadget.RouterCodes (5.8s)
+✔ [9088/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.ExponentCounting.TermValue (5.1s)
+✔ [9089/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.Dealing.EvenSpreading (8.0s)
+✔ [9090/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.ExponentCounting.Weight (6.4s)
+✔ [9091/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.ExponentCounting.Sums (6.6s)
+✔ [9092/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.CrossingRouterGadget.WordNets (5.9s)
+✔ [9093/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.ClosStages.ControlNets (6.1s)
+✔ [9094/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.ExponentCounting.GroupedLookup (7.6s)
+✔ [9095/9272] Built AbcConjecture.Foundations.Spectral.ExtensionModOne.Cover (6.2s)
+✔ [9096/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.ClosStages.EulerSplittingRound (8.2s)
+✔ [9097/9272] Built AbcConjecture.Foundations.Spectral.RingIdentity (8.1s)
+✔ [9098/9272] Built AbcConjecture.Foundations.Spectral.Plane.TangentInequalities (6.5s)
+✔ [9099/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.CloudRouting.RelayCounting (6.1s)
+✔ [9100/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.Defs (6.2s)
+⚠ [9101/9272] Built AbcConjecture.Foundations.DiagonalArgument.Windows.Evaluator (9.5s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Windows/Evaluator.lean:30:16: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Windows/Evaluator.lean:34:28: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+✔ [9102/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.Transfer.Involutions (9.8s)
+✔ [9103/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Balancing.FunctionsOnGoodInputs (8.4s)
+✔ [9104/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.FourWordCrossing.Basic (6.6s)
+✔ [9105/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.CrossingRouterGadget.RouterBlockNet (6.7s)
+✔ [9106/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.Dealing.Stage (6.4s)
+✔ [9107/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.ClosStages.AcrossCopiesSemantics (5.0s)
+✔ [9108/9272] Built AbcConjecture.Foundations.Spectral.ExtensionModOne.Catalyst (5.8s)
+✔ [9109/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.ClosStages.EulerSplittingIteration (7.6s)
+✔ [9110/9272] Built AbcConjecture.Foundations.Spectral.Plane.Tripod (6.2s)
+✔ [9111/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.ExponentCounting.CountingNet (10s)
+✔ [9112/9272] Built AbcConjecture.Foundations.Spectral.Routing (7.5s)
+✔ [9113/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.CloudRouting.Cells (6.7s)
+✔ [9114/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.LevelZero.Sizes (6.7s)
+✔ [9115/9272] Built AbcConjecture.Foundations.Spectral.Plane.Strainer (9.3s)
+✔ [9116/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.RoutingMove.Packing (7.2s)
+✔ [9117/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.LevelZero.TaggedWires (8.0s)
+✔ [9118/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.StarMove.Block (7.8s)
+✔ [9119/9272] Built AbcConjecture.Foundations.Spectral.RatedClass.Approximation (15s)
+✔ [9120/9272] Built AbcConjecture.Foundations.DiagonalArgument.Windows.PieceSystems.EvaluatorCorrectness (8.5s)
+⚠ [9121/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.Transfer.ProductOverPairsKey (8.5s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/ProductOverPairsKey.lean:30:45: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+⚠ [9122/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.StarMove.UpperBoundCost (12s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Splitting/StarMove/UpperBoundCost.lean:87:54: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [9123/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.Normalization (13s)
+✔ [9124/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.CrossingRouterGadget.RouterTables (8.7s)
+⚠ [9125/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.FourWordCrossing.BlockSystems (10s)
+warning: AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/BlockSystems.lean:68:51: `if_true` has been deprecated: Use `ite_true` instead
+✔ [9126/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Balancing.SortedDealing (12s)
+✔ [9127/9272] Built AbcConjecture.Foundations.Spectral.ExtensionModOne.Finite (7.2s)
+⚠ [9128/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.Transfer.GreedyMatching (15s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean:85:18: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean:87:18: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean:87:29: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean:96:28: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean:99:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean:99:23: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean:99:41: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean:100:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean:100:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean:199:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/GreedyMatching.lean:203:35: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [9129/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.ExponentCounting (7.6s)
+✔ [9130/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.StarMove.Crossing (9.3s)
+✔ [9131/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.RoutingMove.RouterUses (10s)
+✔ [9132/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.Rounds.SideConditions (8.5s)
+✔ [9133/9272] Built AbcConjecture.Foundations.DiagonalArgument.Windows.PieceSystems.Slots (9.3s)
+✔ [9134/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.RoutingMove.EdgeConcentration (10s)
+✔ [9135/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.CloudRouting (13s)
+✔ [9136/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.CrossingRouterGadget.RouterSizes (19s)
+✔ [9137/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.FourWordCrossing.RingOfNets (10s)
+✔ [9138/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.RoutingMove.EdgeNormalization (10s)
+✔ [9139/9272] Built AbcConjecture.Foundations.Spectral.ExtensionModOne (7.2s)
+✔ [9140/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.Dealing (22s)
+✔ [9141/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.Transfer.Control (10s)
+✔ [9142/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.Rounds.EdgeSplitting (9.4s)
+✔ [9143/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.RoutingMove.IterationStep (12s)
+✔ [9144/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.Rounds.Iteration (10s)
+✔ [9145/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.StarMove.Links (14s)
+✔ [9146/9272] Built AbcConjecture.Foundations.DiagonalArgument.Windows.PieceSystems.Control (11s)
+✔ [9147/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.CrossingRouterGadget.RouterWords (11s)
+⚠ [9148/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.FourWordCrossing.NormalForm (12s)
+warning: AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/NormalForm.lean:28:18: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/NormalForm.lean:80:94: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/CrossingsGadget/FourWordCrossing/NormalForm.lean:96:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+✔ [9149/9272] Built AbcConjecture.Foundations.Spectral.GeodesicHull (10s)
+✔ [9150/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.Placement.GreedyMatching (9.6s)
+✔ [9151/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.SurvivingTerms.PermutedElements (13s)
+✔ [9152/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.Placement.PartialMoves (8.2s)
+✔ [9153/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.RoutingMove.CloudWires (10s)
+✔ [9154/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.StarMove.Stages (11s)
+✔ [9155/9272] Built AbcConjecture.Foundations.Spectral.Plane (9.0s)
+✔ [9156/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.Placement.Nets (9.2s)
+✔ [9157/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.SurvivingTerms.Bins (9.3s)
+✔ [9158/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.FourWordCrossing.Main (13s)
+✔ [9159/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.CrossingRouterGadget.RouterUniversalTable (18s)
+✔ [9160/9272] Built AbcConjecture.Foundations.Spectral.RatedClass (8.2s)
+✔ [9161/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.FourWordCrossing (6.0s)
+✔ [9162/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.RoutingMove (13s)
+✔ [9163/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.StarMove (15s)
+✔ [9164/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.Placement.Stage (12s)
+✔ [9165/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.RemovalExchange.Defs (5.9s)
+✔ [9166/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.CrossingRouterGadget.RowCut (7.5s)
+✔ [9167/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.Defs (8.3s)
+✔ [9168/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.Rounds.RoutingMove (8.6s)
+✔ [9169/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.RemovalExchange.Masks (9.7s)
+✔ [9170/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.Placement.SortedControls (10s)
+✔ [9171/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.RadixSort.Reduction (9.7s)
+✔ [9172/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.ClosStages.Padding (9.8s)
+✔ [9173/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.CrossingRouterGadget.Crossing (13s)
+✔ [9174/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.Rounds.StarMove (18s)
+✔ [9175/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.SurvivingTerms.Batches (16s)
+✔ [9176/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.RemovalExchange.ExactLengthCrossing (25s)
+✔ [9177/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InductiveStep.VanishingTerms (17s)
+✔ [9178/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.Placement.EvenSpreading (11s)
+✔ [9179/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.RadixSort.StableSortComplexity (10s)
+✔ [9180/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.RadixSort.SortedConsistency (11s)
+✔ [9181/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.ClosStages.InsideInstance (14s)
+✔ [9182/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.ClosStages.AcrossCopiesNets (16s)
+✔ [9183/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.Rounds (13s)
+✔ [9184/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.CrossingRouterGadget (19s)
+✔ [9185/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.RadixSort.OnePass (11s)
+✔ [9186/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.RemovalExchange.StrandExchange (15s)
+✔ [9187/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.RemovalExchange.WireRemoval (15s)
+✔ [9188/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.SurvivingTerms (17s)
+✔ [9189/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.Placement.TwoRounds (15s)
+✔ [9190/9272] Built AbcConjecture.Foundations.DiagonalArgument.CrossingsGadget.RemovalExchange (6.3s)
+✔ [9191/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.ClosStages.AcrossCopiesReduction (13s)
+✔ [9192/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.RadixSort.AllPasses (8.8s)
+✔ [9193/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InductiveStep.Bins (7.0s)
+✔ [9194/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.LevelZero.OperationAlphabet (9.6s)
+✔ [9195/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.Placement.Words (8.9s)
+✔ [9196/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.ClosStages (5.6s)
+✔ [9197/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.Transfer.PermutationExpansion (7.3s)
+✔ [9198/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.LevelZero.CycleLayout (6.3s)
+✔ [9199/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.RadixSort (7.2s)
+✔ [9200/9272] Built AbcConjecture.Foundations.DiagonalArgument.Rearrangement.Placement (5.5s)
+✔ [9201/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.ThickPairConditions.ClosStages (5.6s)
+⚠ [9202/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.Transfer.PermutationCut (5.7s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationCut.lean:83:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Boxes/Transfer/PermutationCut.lean:99:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [9203/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.LevelZero.LargeArity (7.5s)
+✔ [9204/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.ThickPairConditions.AcrossCopies (4.7s)
+✔ [9205/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.Transfer.Assembly (5.1s)
+✔ [9206/9272] Built AbcConjecture.Foundations.DiagonalArgument.Splitting.LevelZero (7.6s)
+✔ [9207/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.Transfer (7.1s)
+✔ [9208/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InstanceStep.Defs (4.4s)
+✔ [9209/9272] Built AbcConjecture.Foundations.DiagonalArgument.Windows.PieceSystems (6.1s)
+✔ [9210/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InstanceStep.Lemmas (4.0s)
+✔ [9211/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Defs (6.3s)
+✔ [9212/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.SplittingLevel (8.6s)
+✔ [9213/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.InnerSplitting.SlotAssignmentNet (9.1s)
+✔ [9214/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InstanceStep.FirstExpansion (10s)
+✔ [9215/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Layout.Strands (9.5s)
+✔ [9216/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Layout.CellLabels (10s)
+✔ [9217/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.SimulatingNet.Factors (10s)
+✔ [9218/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.SimulatingNet.LocalControl (10s)
+✔ [9219/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Conclusion.Inputs (11s)
+✔ [9220/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Conclusion.CenterLineForm (11s)
+✔ [9221/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.CellRewriting (10s)
+✔ [9222/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InstanceStep.SecondExpansion (10s)
+✔ [9223/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Balancing.LabelMap (16s)
+✔ [9224/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Layout.CellValue (7.6s)
+✔ [9225/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.InnerSplitting.LookupDigits (8.7s)
+✔ [9226/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.InnerSplitting.RelocationIdentity (9.6s)
+✔ [9227/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.SimulatingNet.Control (14s)
+✔ [9228/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Layout.Summation (9.3s)
+✔ [9229/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InstanceStep.HalfAxisCut (12s)
+✔ [9230/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.InnerSplitting.RelocationNets (10s)
+✔ [9231/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.InnerSplitting.Lookup (12s)
+✔ [9232/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.SimulatingNet.Form (23s)
+✔ [9233/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Layout (6.8s)
+✔ [9234/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InstanceStep.Layout (6.9s)
+✔ [9235/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Balancing.ControlSizes (19s)
+✔ [9236/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.SimulatingNet (5.7s)
+✔ [9237/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InstanceStep.NetSize (7.3s)
+✔ [9238/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InstanceStep.NamedTerms (8.2s)
+✔ [9239/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InstanceStep.BitCounts (8.2s)
+✔ [9240/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Balancing.Control (11s)
+✔ [9241/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.InnerSplitting.Relocation (14s)
+✔ [9242/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InstanceStep.CutBound (5.4s)
+✔ [9243/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.InnerSplitting (4.5s)
+✔ [9244/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Balancing.WindowAssignment (5.4s)
+✔ [9245/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InstanceStep (6.6s)
+✔ [9246/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Balancing (4.9s)
+✔ [9247/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InductiveStep.AllInstances (6.1s)
+✔ [9248/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Conclusion (4.1s)
+✔ [9249/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InductiveStep.Sizes (4.9s)
+✔ [9250/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.InductiveStep (3.3s)
+✔ [9251/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.ThickPairConditions.Levels (3.3s)
+✔ [9252/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.ThickPairConditions (3.3s)
+✔ [9253/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.ThinConsistency.RadixSortReductionsCost (2.7s)
+✔ [9254/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.ThinConsistency.Iteration (3.3s)
+✔ [9255/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.ThinConsistency.OneLevel (6.1s)
+✔ [9256/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.ThinConsistency.Recursion (2.8s)
+✔ [9257/9272] Built AbcConjecture.Foundations.DiagonalArgument.Boxes.ThinConsistency (5.1s)
+✔ [9258/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Parameters.Defs (2.8s)
+✔ [9259/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Parameters.Choice (2.6s)
+✔ [9260/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Parameters.Existence (3.2s)
+✔ [9261/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Parameters.Constants (6.8s)
+✔ [9262/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Parameters.ComplexityBoundsCost (7.7s)
+✔ [9263/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Parameters.Boxes (7.0s)
+✔ [9264/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Parameters.InnerLevel (8.5s)
+✔ [9265/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Parameters.OuterLevel (13s)
+✔ [9266/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Parameters.Conclusion (8.4s)
+✔ [9267/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Parameters (2.4s)
+⚠ [9268/9272] Built AbcConjecture.Foundations.DiagonalArgument.Diagonalization.Cells (4.7s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Cells.lean:26:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Cells.lean:26:47: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Cells.lean:32:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Cells.lean:32:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Cells.lean:32:66: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: AbcConjecture/Foundations/DiagonalArgument/Diagonalization/Cells.lean:103:87: exponent 1020 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [9269/9272] Built AbcConjecture.Foundations.DiagonalArgument.Main (5.2s)
+warning: AbcConjecture/Foundations/DiagonalArgument/Main.lean:48:4: exponent 1030 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+✔ [9270/9272] Built AbcConjecture.Foundations.DiagonalArgument (2.2s)
+✔ [9271/9272] Built ReverseTransportCheck (14s)
+Build completed successfully (9272 jobs).
+real 435.69
+user 1803.85
+sys 511.21
+---
+EXIT_CODE=0

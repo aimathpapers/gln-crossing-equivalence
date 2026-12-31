@@ -1,0 +1,361 @@
+# Diff Log: AndrewVSutherland/alpoge-anon-claude vs constantterm/gln RingIdentity.lean
+# Generated UTC: 2026-12-31T00:07:43Z
+# alpoge-anon-claude repo: https://github.com/AndrewVSutherland/alpoge-anon-claude (read-only clone)
+# alpoge-anon-claude HEAD: d4095ece07abc1a29b3b774a14932f72dc158b13
+# gln repo commit:         9924a353b78b2920c20fdf585ae0e302d6206451
+# gln file:                AbcConjecture/Foundations/Statement/RingIdentity.lean (sha256=2d0f2ddc4cb9f8166aa14418e15e09c46d576e006adc56af24ddec1df5fbbea1)
+# alpoge counterpart:      projects/*/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean (15 projects)
+#
+# VERDICT: IDENTICAL UP TO RENAMING
+#   - Definitions & statements (lines 1-35: oppositePairIndicator/crossing, DyadicFourCycleTable/RingTerm,
+#     contract/value, HasDyadicCycleApproximation/RingIdentity, DyadicCycleLowerBound/NoRingIdentity,
+#     FilterAtTopCondition_5/NoRingIdentityHalf): IDENTICAL UP TO RENAMING across ALL 15/15 projects.
+#   - Entire file including helper proofs (lines 1-83): IDENTICAL UP TO RENAMING across 13/15 projects (01..13).
+#   - Projects 14-l-function-zeros & 15-zilber-pink: lines 1-35 IDENTICAL UP TO RENAMING; lines 36-84 have
+#     different proof bodies for the same two helper lemmas (accInProof_6/mul_two_pow, andEventuallyFilter/weaken).
+
+## 1. SHA-256 Manifest Across All 15 Projects
+2f9b3d61070eb5a3593450d2ba356fa40d4d0cce9941358049ac8544999c8d06  projects/01-torsion-lang-silverman-shafarevich/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_1_FULL_83L_MATCH]
+2f9b3d61070eb5a3593450d2ba356fa40d4d0cce9941358049ac8544999c8d06  projects/02-sharp-mordell-faltings-bmy/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_1_FULL_83L_MATCH]
+2f9b3d61070eb5a3593450d2ba356fa40d4d0cce9941358049ac8544999c8d06  projects/03-effective-mordell-skolem-ridout/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_1_FULL_83L_MATCH]
+2f9b3d61070eb5a3593450d2ba356fa40d4d0cce9941358049ac8544999c8d06  projects/04-bombieri-lang-heights-hypersurfaces/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_1_FULL_83L_MATCH]
+2f9b3d61070eb5a3593450d2ba356fa40d4d0cce9941358049ac8544999c8d06  projects/05-szpiro-fueter-polya-faltings-cosets/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_1_FULL_83L_MATCH]
+2f9b3d61070eb5a3593450d2ba356fa40d4d0cce9941358049ac8544999c8d06  projects/06-vojta/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_1_FULL_83L_MATCH]
+2f9b3d61070eb5a3593450d2ba356fa40d4d0cce9941358049ac8544999c8d06  projects/07-polynomial-values/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_1_FULL_83L_MATCH]
+2f9b3d61070eb5a3593450d2ba356fa40d4d0cce9941358049ac8544999c8d06  projects/08-uniform-mordell-count/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_1_FULL_83L_MATCH]
+2f9b3d61070eb5a3593450d2ba356fa40d4d0cce9941358049ac8544999c8d06  projects/09-bombieri-lang-heights-explicit/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_1_FULL_83L_MATCH]
+2f9b3d61070eb5a3593450d2ba356fa40d4d0cce9941358049ac8544999c8d06  projects/10-szpiro-over-rationals/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_1_FULL_83L_MATCH]
+2f9b3d61070eb5a3593450d2ba356fa40d4d0cce9941358049ac8544999c8d06  projects/11-abc-roth-subspace-class-groups/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_1_FULL_83L_MATCH]
+2f9b3d61070eb5a3593450d2ba356fa40d4d0cce9941358049ac8544999c8d06  projects/12-four-term-equation/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_1_FULL_83L_MATCH]
+2f9b3d61070eb5a3593450d2ba356fa40d4d0cce9941358049ac8544999c8d06  projects/13-abc-number-fields/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_1_FULL_83L_MATCH]
+ff25f576a4d3c898c04d7b4251a6597caef131c4718965e02e41e61d00b7af12  projects/14-l-function-zeros/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_2_DEFS_35L_MATCH_ALT_PROOF]
+ff25f576a4d3c898c04d7b4251a6597caef131c4718965e02e41e61d00b7af12  projects/15-zilber-pink/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean  [VARIANT_2_DEFS_35L_MATCH_ALT_PROOF]
+2d0f2ddc4cb9f8166aa14418e15e09c46d576e006adc56af24ddec1df5fbbea1  gln:9924a353b78b2920c20fdf585ae0e302d6206451:AbcConjecture/Foundations/Statement/RingIdentity.lean
+
+## 2. Provenance Entries in names/renames.tsv
+w357961.w026558	def	DyadicCycleLowerBound	ArithmeticProofFramework.DyadicCycleLowerBound	First review	reviewed		There are δ > 0 and C ∈ ℕ such that, for infinitely many N, 2^(−CN) times the indicator of {x₀ = x₂, x₁ = x₃} on (Fin 2^N)⁴ is not within 2^(−2CN), at every point, of an integer-valued function plus J ≤ 2^(δN) terms, each a 4-cycle contraction of {−1, 0, 1}-valued tables (bond sizes 2^p and 2^(N−p)) divided by a power of 2.
+w357961.w026558.w549186	theorem	nonempty_liouvilleFlatCertificate	ArithmeticProofFramework.DyadicCycleLowerBound.nonempty_liouvilleFlatCertificate	First review	reviewed		If the dyadic cycle lower bound holds, a Liouville flat certificate exists.
+w357961.w737099	structure	DyadicFourCycleTable	ArithmeticProofFramework.DyadicFourCycleTable	First review	reviewed		Data for a four-cycle contraction: a bit split p ≤ N, an exponent h for the denominator 2^h, and four sign-valued tables, one per vertex, indexed by a value in Fin (2^N), an index in Fin (2^p) and an index in Fin (2^(N − p)).
+w357961.w737099.v080867	def	contract	ArithmeticProofFramework.DyadicFourCycleTable.contract	First review	reviewed		Contracts the four sign tables around the cycle 0–1–2–3–0 (edges 0–1 and 2–3 carry indices in Fin (2^p), edges 1–2 and 3–0 indices in Fin (2^(N − p))) at the values x 0, …, x 3, and divides by 2^h.
+w357961.w746401	def	HasDyadicCycleApproximation	ArithmeticProofFramework.HasDyadicCycleApproximation	First review	reviewed		θ times the indicator of x₀ = x₂ and x₁ = x₃ (x : Fin 4 → Fin 2^N) is within acc, modulo an integer-valued function, of a sum of J four-cycle contractions of sign tables, each divided by a power of 2.
+w357961.w747749	def	oppositePairIndicator	ArithmeticProofFramework.oppositePairIndicator	First review	reviewed		Indicator that the labels at vertices 0 and 2 agree and those at 1 and 3 agree.
+
+## 3. Bijective 14-Symbol Identifier Renaming Map (alpoge-anon-claude -> gln)
+  ArithmeticProofFramework  ->  AbcFoundations
+  oppositePairIndicator  ->  crossing
+  DyadicFourCycleTable  ->  RingTerm
+  .contract  ->  .value
+  HasDyadicCycleApproximation  ->  RingIdentity
+  DyadicCycleLowerBound  ->  NoRingIdentity
+  FilterAtTopCondition_5  ->  NoRingIdentityHalf
+  accInProof_6  ->  mul_two_pow
+  andEventuallyFilter  ->  weaken
+  hAbel  ->  i₀₁
+  signType_10  ->  k₀₃
+  signType_9  ->  k₁₂
+  hZImpl  ->  hZ
+  hJImpl  ->  hJ
+
+## 4. Post-Renaming Verification
+Variant 1 (projects/01-torsion-lang-silverman-shafarevich/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean, lines 1-83) after renaming == gln RingIdentity.lean (lines 1-83): True (0 diff bytes)
+Variant 2 (projects/14-l-function-zeros/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean, lines 1-35) after renaming == gln RingIdentity.lean (lines 1-35): True (0 diff bytes)
+
+## 5. Raw Unified Diff: Variant 1 (projects 01-13) vs gln RingIdentity.lean
+--- alpoge-anon-claude:projects/01-torsion-lang-silverman-shafarevich/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean
++++ gln:9924a353b78b2920c20fdf585ae0e302d6206451:AbcConjecture/Foundations/Statement/RingIdentity.lean
+@@ -6,46 +6,46 @@
+ 
+ open UniqueFactorizationMonoid
+ 
+-namespace ArithmeticProofFramework
++namespace AbcFoundations
+ 
+-def oppositePairIndicator (N : ℕ) (x : Fin 4 → Fin (2 ^ N)) : ℤ :=
++def crossing (N : ℕ) (x : Fin 4 → Fin (2 ^ N)) : ℤ :=
+   if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0
+ 
+-structure DyadicFourCycleTable (N : ℕ) where
++structure RingTerm (N : ℕ) where
+   p : ℕ
+   hp : p ≤ N
+   h : ℕ
+   table : Fin 4 → Fin (2 ^ N) → Fin (2 ^ p) → Fin (2 ^ (N - p)) → SignType
+ 
+-noncomputable def DyadicFourCycleTable.contract {N : ℕ} (t : DyadicFourCycleTable N) (x : Fin 4 → Fin (2 ^ N)) : ℝ :=
+-  (∑ hAbel, ∑ i₂₃, ∑ signType_10, ∑ signType_9, (t.table 0 (x 0) hAbel signType_10 : ℝ) * (t.table 1 (x 1) hAbel signType_9 : ℝ) *
+-    (t.table 2 (x 2) i₂₃ signType_9 : ℝ) * (t.table 3 (x 3) i₂₃ signType_10 : ℝ)) / 2 ^ t.h
++noncomputable def RingTerm.value {N : ℕ} (t : RingTerm N) (x : Fin 4 → Fin (2 ^ N)) : ℝ :=
++  (∑ i₀₁, ∑ i₂₃, ∑ k₀₃, ∑ k₁₂, (t.table 0 (x 0) i₀₁ k₀₃ : ℝ) * (t.table 1 (x 1) i₀₁ k₁₂ : ℝ) *
++    (t.table 2 (x 2) i₂₃ k₁₂ : ℝ) * (t.table 3 (x 3) i₂₃ k₀₃ : ℝ)) / 2 ^ t.h
+ 
+-def HasDyadicCycleApproximation (N J : ℕ) (θ acc : ℝ) : Prop :=
+-  ∃ (t : Fin J → DyadicFourCycleTable N) (Z : (Fin 4 → Fin (2 ^ N)) → ℤ), ∀ x,
+-    |θ * oppositePairIndicator N x - ∑ j, (t j).contract x - Z x| ≤ acc
++def RingIdentity (N J : ℕ) (θ acc : ℝ) : Prop :=
++  ∃ (t : Fin J → RingTerm N) (Z : (Fin 4 → Fin (2 ^ N)) → ℤ), ∀ x,
++    |θ * crossing N x - ∑ j, (t j).value x - Z x| ≤ acc
+ 
+-def DyadicCycleLowerBound : Prop :=
++def NoRingIdentity : Prop :=
+   ∃ (δ : ℝ) (C : ℕ), 0 < δ ∧ ∃ᶠ N : ℕ in Filter.atTop, ∀ J : ℕ, (J : ℝ) ≤ 2 ^ (δ * N) →
+-    ¬ HasDyadicCycleApproximation N J (1 / 2 ^ (C * N)) (1 / 2 ^ (2 * C * N))
++    ¬ RingIdentity N J (1 / 2 ^ (C * N)) (1 / 2 ^ (2 * C * N))
+ 
+-def FilterAtTopCondition_5 : Prop :=
++def NoRingIdentityHalf : Prop :=
+   ∃ (δ : ℝ) (C : ℕ), 0 < δ ∧ ∃ᶠ N : ℕ in Filter.atTop, ∀ J : ℕ, (J : ℝ) ≤ 2 ^ (δ * N) →
+-    ¬ HasDyadicCycleApproximation N J (1 / 2) (1 / 2 ^ (C * N))
++    ¬ RingIdentity N J (1 / 2) (1 / 2 ^ (C * N))
+ 
+-theorem HasDyadicCycleApproximation.accInProof_6 {N J : ℕ} {θ acc : ℝ} (k : ℕ) (H : HasDyadicCycleApproximation N J θ acc) :
+-    HasDyadicCycleApproximation N J (2 ^ k * θ) (2 ^ k * acc) := by
+-  obtain ⟨t, Z, hZImpl⟩ := H
+-  have hint : ∀ (s : DyadicFourCycleTable N) x, ∃ n : ℤ, s.contract x = n / 2 ^ s.h := fun s x =>
+-    ⟨∑ hAbel, ∑ i₂₃, ∑ signType_10, ∑ signType_9, (s.table 0 (x 0) hAbel signType_10 : ℤ) * (s.table 1 (x 1) hAbel signType_9 : ℤ) *
+-      (s.table 2 (x 2) i₂₃ signType_9 : ℤ) * (s.table 3 (x 3) i₂₃ signType_10 : ℤ), by simp [DyadicFourCycleTable.contract]⟩
+-  let t' : Fin J → DyadicFourCycleTable N := fun j => { t j with h := (t j).h - k }
+-  have hdiff : ∀ j x, ∃ n : ℤ, 2 ^ k * (t j).contract x = (t' j).contract x + n := by
++theorem RingIdentity.mul_two_pow {N J : ℕ} {θ acc : ℝ} (k : ℕ) (H : RingIdentity N J θ acc) :
++    RingIdentity N J (2 ^ k * θ) (2 ^ k * acc) := by
++  obtain ⟨t, Z, hZ⟩ := H
++  have hint : ∀ (s : RingTerm N) x, ∃ n : ℤ, s.value x = n / 2 ^ s.h := fun s x =>
++    ⟨∑ i₀₁, ∑ i₂₃, ∑ k₀₃, ∑ k₁₂, (s.table 0 (x 0) i₀₁ k₀₃ : ℤ) * (s.table 1 (x 1) i₀₁ k₁₂ : ℤ) *
++      (s.table 2 (x 2) i₂₃ k₁₂ : ℤ) * (s.table 3 (x 3) i₂₃ k₀₃ : ℤ), by simp [RingTerm.value]⟩
++  let t' : Fin J → RingTerm N := fun j => { t j with h := (t j).h - k }
++  have hdiff : ∀ j x, ∃ n : ℤ, 2 ^ k * (t j).value x = (t' j).value x + n := by
+     intro j x
+     obtain ⟨n, hn⟩ := hint (t j) x
+-    have hn' : (t' j).contract x = n / 2 ^ ((t j).h - k) := by
+-      have : (t j).contract x * 2 ^ (t j).h = n := by rw [hn]; field_simp
+-      rw [← this]; simp [DyadicFourCycleTable.contract, t']
++    have hn' : (t' j).value x = n / 2 ^ ((t j).h - k) := by
++      have : (t j).value x * 2 ^ (t j).h = n := by rw [hn]; field_simp
++      rw [← this]; simp [RingTerm.value, t']
+     rcases le_total k (t j).h with hk | hk
+     · refine ⟨0, ?_⟩
+       obtain ⟨d, hd⟩ := Nat.exists_eq_add_of_le hk
+@@ -55,29 +55,29 @@
+       rw [hn', hn, Nat.sub_eq_zero_of_le hk, hd, pow_add]; push_cast; field_simp; ring
+   choose n hn using hdiff
+   refine ⟨t', fun x => 2 ^ k * Z x + ∑ j, n j x, fun x => ?_⟩
+-  have : 2 ^ k * θ * oppositePairIndicator N x - ∑ j, (t' j).contract x - ((2 ^ k * Z x + ∑ j, n j x : ℤ) : ℝ)
+-      = 2 ^ k * (θ * oppositePairIndicator N x - ∑ j, (t j).contract x - Z x) := by
++  have : 2 ^ k * θ * crossing N x - ∑ j, (t' j).value x - ((2 ^ k * Z x + ∑ j, n j x : ℤ) : ℝ)
++      = 2 ^ k * (θ * crossing N x - ∑ j, (t j).value x - Z x) := by
+     rw [mul_sub, mul_sub, Finset.mul_sum]; simp only [hn, Finset.sum_add_distrib]; push_cast; ring
+   rw [this, abs_mul, abs_of_pos (by positivity)]
+-  exact mul_le_mul_of_nonneg_left (hZImpl x) (by positivity)
++  exact mul_le_mul_of_nonneg_left (hZ x) (by positivity)
+ 
+-theorem HasDyadicCycleApproximation.mono {N J : ℕ} {θ acc acc' : ℝ} (h : acc ≤ acc') (H : HasDyadicCycleApproximation N J θ acc) :
+-    HasDyadicCycleApproximation N J θ acc' :=
+-  let ⟨t, Z, hZImpl⟩ := H; ⟨t, Z, fun x => (hZImpl x).trans h⟩
++theorem RingIdentity.mono {N J : ℕ} {θ acc acc' : ℝ} (h : acc ≤ acc') (H : RingIdentity N J θ acc) :
++    RingIdentity N J θ acc' :=
++  let ⟨t, Z, hZ⟩ := H; ⟨t, Z, fun x => (hZ x).trans h⟩
+ 
+-theorem FilterAtTopCondition_5.andEventuallyFilter (H : FilterAtTopCondition_5) : DyadicCycleLowerBound := by
++theorem NoRingIdentityHalf.weaken (H : NoRingIdentityHalf) : NoRingIdentity := by
+   obtain ⟨δ, C, hδ, H⟩ := H
+   refine ⟨δ, C + 1, hδ, (H.and_eventually (Filter.eventually_ge_atTop 1)).mono ?_⟩
+-  rintro N ⟨hN, h1⟩ J hJImpl hI
++  rintro N ⟨hN, h1⟩ J hJ hI
+   obtain ⟨k, hk⟩ : ∃ k, (C + 1) * N = k + 1 := ⟨(C + 1) * N - 1, by have : 1 ≤ (C + 1) * N := Nat.mul_pos (by omega) h1; omega⟩
+-  have h2 := hI.accInProof_6 k
++  have h2 := hI.mul_two_pow k
+   have e1 : (2 : ℝ) ^ k * (1 / 2 ^ ((C + 1) * N)) = 1 / 2 := by rw [hk, pow_succ]; field_simp
+   rw [e1] at h2
+-  refine hN J hJImpl (h2.mono ?_)
++  refine hN J hJ (h2.mono ?_)
+   have e2 : 2 * (C + 1) * N = k + (C * N + (N + 1)) := by nlinarith
+   rw [e2, pow_add, pow_add]
+   have : (1 : ℝ) ≤ 2 ^ (N + 1) := one_le_pow₀ (by norm_num)
+   rw [mul_one_div, div_le_div_iff₀ (by positivity) (by positivity)]
+   nlinarith [show (0 : ℝ) < 2 ^ k * 2 ^ (C * N) by positivity]
+ 
+-end ArithmeticProofFramework
++end AbcFoundations
+
+## 6. Raw Unified Diff: Variant 2 (projects 14-15) vs Variant 1 (projects 01-13)
+--- alpoge-anon-claude:projects/01-torsion-lang-silverman-shafarevich/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean
++++ alpoge-anon-claude:projects/14-l-function-zeros/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean
+@@ -35,49 +35,50 @@
+ 
+ theorem HasDyadicCycleApproximation.accInProof_6 {N J : ℕ} {θ acc : ℝ} (k : ℕ) (H : HasDyadicCycleApproximation N J θ acc) :
+     HasDyadicCycleApproximation N J (2 ^ k * θ) (2 ^ k * acc) := by
++  classical
+   obtain ⟨t, Z, hZImpl⟩ := H
+-  have hint : ∀ (s : DyadicFourCycleTable N) x, ∃ n : ℤ, s.contract x = n / 2 ^ s.h := fun s x =>
+-    ⟨∑ hAbel, ∑ i₂₃, ∑ signType_10, ∑ signType_9, (s.table 0 (x 0) hAbel signType_10 : ℤ) * (s.table 1 (x 1) hAbel signType_9 : ℤ) *
+-      (s.table 2 (x 2) i₂₃ signType_9 : ℤ) * (s.table 3 (x 3) i₂₃ signType_10 : ℤ), by simp [DyadicFourCycleTable.contract]⟩
+-  let t' : Fin J → DyadicFourCycleTable N := fun j => { t j with h := (t j).h - k }
+-  have hdiff : ∀ j x, ∃ n : ℤ, 2 ^ k * (t j).contract x = (t' j).contract x + n := by
++  let S : Fin J → (Fin 4 → Fin (2 ^ N)) → ℤ := fun j x => ∑ a, ∑ b, ∑ c, ∑ d,
++    ((t j).table 0 (x 0) a c : ℤ) * (t j).table 1 (x 1) a d * (t j).table 2 (x 2) b d *
++      (t j).table 3 (x 3) b c
++  let t' : Fin J → DyadicFourCycleTable N := fun j =>
++    if k ≤ (t j).h then { t j with h := (t j).h - k } else { t j with table := fun _ _ _ _ => 0 }
++  let W : Fin J → (Fin 4 → Fin (2 ^ N)) → ℤ := fun j x =>
++    if k ≤ (t j).h then 0 else S j x * 2 ^ (k - (t j).h)
++  have key : ∀ j x, (t' j).contract x + W j x = 2 ^ k * (t j).contract x := by
+     intro j x
+-    obtain ⟨n, hn⟩ := hint (t j) x
+-    have hn' : (t' j).contract x = n / 2 ^ ((t j).h - k) := by
+-      have : (t j).contract x * 2 ^ (t j).h = n := by rw [hn]; field_simp
+-      rw [← this]; simp [DyadicFourCycleTable.contract, t']
+-    rcases le_total k (t j).h with hk | hk
+-    · refine ⟨0, ?_⟩
+-      obtain ⟨d, hd⟩ := Nat.exists_eq_add_of_le hk
+-      rw [hn', hn, hd, Nat.add_sub_cancel_left, pow_add]; field_simp; simp
+-    · obtain ⟨d, hd⟩ := Nat.exists_eq_add_of_le hk
+-      refine ⟨(2 ^ d - 1) * n, ?_⟩
+-      rw [hn', hn, Nat.sub_eq_zero_of_le hk, hd, pow_add]; push_cast; field_simp; ring
+-  choose n hn using hdiff
+-  refine ⟨t', fun x => 2 ^ k * Z x + ∑ j, n j x, fun x => ?_⟩
+-  have : 2 ^ k * θ * oppositePairIndicator N x - ∑ j, (t' j).contract x - ((2 ^ k * Z x + ∑ j, n j x : ℤ) : ℝ)
++    by_cases hk : k ≤ (t j).h
++    · rw [show t' j = { t j with h := (t j).h - k } from if_pos hk]
++      simp only [W, if_pos hk, DyadicFourCycleTable.contract, Int.cast_zero, add_zero]
++      rw [pow_sub₀ _ two_ne_zero hk]
++      field_simp
++    · rw [show t' j = { t j with table := fun _ _ _ _ => 0 } from if_neg hk]
++      simp only [W, if_neg hk, DyadicFourCycleTable.contract, S]
++      push_cast [SignType.intCast_cast]
++      rw [pow_sub₀ _ two_ne_zero (by omega)]
++      field_simp
++      simp
++  refine ⟨t', fun x => 2 ^ k * Z x + ∑ j, W j x, fun x => ?_⟩
++  have hs : ∑ j, (t' j).contract x + ∑ j, (W j x : ℝ) = 2 ^ k * ∑ j, (t j).contract x := by
++    rw [← Finset.sum_add_distrib, Finset.mul_sum]; exact Finset.sum_congr rfl fun j _ => key j x
++  have e : 2 ^ k * θ * oppositePairIndicator N x - ∑ j, (t' j).contract x - ((2 ^ k * Z x + ∑ j, W j x : ℤ) : ℝ)
+       = 2 ^ k * (θ * oppositePairIndicator N x - ∑ j, (t j).contract x - Z x) := by
+-    rw [mul_sub, mul_sub, Finset.mul_sum]; simp only [hn, Finset.sum_add_distrib]; push_cast; ring
+-  rw [this, abs_mul, abs_of_pos (by positivity)]
++    push_cast; linear_combination (-1 : ℝ) * hs
++  rw [e, abs_mul, abs_of_pos (by positivity)]
+   exact mul_le_mul_of_nonneg_left (hZImpl x) (by positivity)
+ 
+-theorem HasDyadicCycleApproximation.mono {N J : ℕ} {θ acc acc' : ℝ} (h : acc ≤ acc') (H : HasDyadicCycleApproximation N J θ acc) :
+-    HasDyadicCycleApproximation N J θ acc' :=
++theorem HasDyadicCycleApproximation.mono {N J : ℕ} {θ acc acc' : ℝ} (h : acc ≤ acc')
++    (H : HasDyadicCycleApproximation N J θ acc) : HasDyadicCycleApproximation N J θ acc' :=
+   let ⟨t, Z, hZImpl⟩ := H; ⟨t, Z, fun x => (hZImpl x).trans h⟩
+ 
+ theorem FilterAtTopCondition_5.andEventuallyFilter (H : FilterAtTopCondition_5) : DyadicCycleLowerBound := by
+-  obtain ⟨δ, C, hδ, H⟩ := H
+-  refine ⟨δ, C + 1, hδ, (H.and_eventually (Filter.eventually_ge_atTop 1)).mono ?_⟩
+-  rintro N ⟨hN, h1⟩ J hJImpl hI
+-  obtain ⟨k, hk⟩ : ∃ k, (C + 1) * N = k + 1 := ⟨(C + 1) * N - 1, by have : 1 ≤ (C + 1) * N := Nat.mul_pos (by omega) h1; omega⟩
+-  have h2 := hI.accInProof_6 k
+-  have e1 : (2 : ℝ) ^ k * (1 / 2 ^ ((C + 1) * N)) = 1 / 2 := by rw [hk, pow_succ]; field_simp
+-  rw [e1] at h2
+-  refine hN J hJImpl (h2.mono ?_)
+-  have e2 : 2 * (C + 1) * N = k + (C * N + (N + 1)) := by nlinarith
+-  rw [e2, pow_add, pow_add]
+-  have : (1 : ℝ) ≤ 2 ^ (N + 1) := one_le_pow₀ (by norm_num)
+-  rw [mul_one_div, div_le_div_iff₀ (by positivity) (by positivity)]
+-  nlinarith [show (0 : ℝ) < 2 ^ k * 2 ^ (C * N) by positivity]
++  obtain ⟨δ, C, hδ, hN⟩ := H
++  refine ⟨δ, C + 1, hδ, (hN.and_eventually (Filter.eventually_ge_atTop 1)).mono ?_⟩
++  rintro N ⟨hN, h1⟩ J hJImpl hR
++  set m := (C + 1) * N - 1
++  have hM : (C + 1) * N = m + 1 := (Nat.sub_add_cancel (Nat.mul_pos (Nat.succ_pos C) h1)).symm
++  have e : (2 : ℝ) ^ m * (1 / 2 ^ ((C + 1) * N)) = 1 / 2 := by rw [hM, pow_succ]; field_simp
++  refine hN J hJImpl (e ▸ (hR.accInProof_6 m).mono ?_)
++  rw [mul_one_div, div_le_div_iff₀ (by positivity) (by positivity), one_mul, ← pow_add]
++  exact pow_le_pow_right₀ (by norm_num) (by nlinarith)
+ 
+ end ArithmeticProofFramework
+
+## 7. Post-Renaming Residual Diff: Variant 2 (projects 14-15) vs gln RingIdentity.lean
+--- alpoge-anon-claude:projects/14-l-function-zeros/src/P/Framework/TensorValuations/DyadicCycleApproximation/DyadicFourCycleTable.lean [renamed]
++++ gln:9924a353b78b2920c20fdf585ae0e302d6206451:AbcConjecture/Foundations/Statement/RingIdentity.lean
+@@ -35,50 +35,49 @@
+ 
+ theorem RingIdentity.mul_two_pow {N J : ℕ} {θ acc : ℝ} (k : ℕ) (H : RingIdentity N J θ acc) :
+     RingIdentity N J (2 ^ k * θ) (2 ^ k * acc) := by
+-  classical
+   obtain ⟨t, Z, hZ⟩ := H
+-  let S : Fin J → (Fin 4 → Fin (2 ^ N)) → ℤ := fun j x => ∑ a, ∑ b, ∑ c, ∑ d,
+-    ((t j).table 0 (x 0) a c : ℤ) * (t j).table 1 (x 1) a d * (t j).table 2 (x 2) b d *
+-      (t j).table 3 (x 3) b c
+-  let t' : Fin J → RingTerm N := fun j =>
+-    if k ≤ (t j).h then { t j with h := (t j).h - k } else { t j with table := fun _ _ _ _ => 0 }
+-  let W : Fin J → (Fin 4 → Fin (2 ^ N)) → ℤ := fun j x =>
+-    if k ≤ (t j).h then 0 else S j x * 2 ^ (k - (t j).h)
+-  have key : ∀ j x, (t' j).value x + W j x = 2 ^ k * (t j).value x := by
++  have hint : ∀ (s : RingTerm N) x, ∃ n : ℤ, s.value x = n / 2 ^ s.h := fun s x =>
++    ⟨∑ i₀₁, ∑ i₂₃, ∑ k₀₃, ∑ k₁₂, (s.table 0 (x 0) i₀₁ k₀₃ : ℤ) * (s.table 1 (x 1) i₀₁ k₁₂ : ℤ) *
++      (s.table 2 (x 2) i₂₃ k₁₂ : ℤ) * (s.table 3 (x 3) i₂₃ k₀₃ : ℤ), by simp [RingTerm.value]⟩
++  let t' : Fin J → RingTerm N := fun j => { t j with h := (t j).h - k }
++  have hdiff : ∀ j x, ∃ n : ℤ, 2 ^ k * (t j).value x = (t' j).value x + n := by
+     intro j x
+-    by_cases hk : k ≤ (t j).h
+-    · rw [show t' j = { t j with h := (t j).h - k } from if_pos hk]
+-      simp only [W, if_pos hk, RingTerm.value, Int.cast_zero, add_zero]
+-      rw [pow_sub₀ _ two_ne_zero hk]
+-      field_simp
+-    · rw [show t' j = { t j with table := fun _ _ _ _ => 0 } from if_neg hk]
+-      simp only [W, if_neg hk, RingTerm.value, S]
+-      push_cast [SignType.intCast_cast]
+-      rw [pow_sub₀ _ two_ne_zero (by omega)]
+-      field_simp
+-      simp
+-  refine ⟨t', fun x => 2 ^ k * Z x + ∑ j, W j x, fun x => ?_⟩
+-  have hs : ∑ j, (t' j).value x + ∑ j, (W j x : ℝ) = 2 ^ k * ∑ j, (t j).value x := by
+-    rw [← Finset.sum_add_distrib, Finset.mul_sum]; exact Finset.sum_congr rfl fun j _ => key j x
+-  have e : 2 ^ k * θ * crossing N x - ∑ j, (t' j).value x - ((2 ^ k * Z x + ∑ j, W j x : ℤ) : ℝ)
++    obtain ⟨n, hn⟩ := hint (t j) x
++    have hn' : (t' j).value x = n / 2 ^ ((t j).h - k) := by
++      have : (t j).value x * 2 ^ (t j).h = n := by rw [hn]; field_simp
++      rw [← this]; simp [RingTerm.value, t']
++    rcases le_total k (t j).h with hk | hk
++    · refine ⟨0, ?_⟩
++      obtain ⟨d, hd⟩ := Nat.exists_eq_add_of_le hk
++      rw [hn', hn, hd, Nat.add_sub_cancel_left, pow_add]; field_simp; simp
++    · obtain ⟨d, hd⟩ := Nat.exists_eq_add_of_le hk
++      refine ⟨(2 ^ d - 1) * n, ?_⟩
++      rw [hn', hn, Nat.sub_eq_zero_of_le hk, hd, pow_add]; push_cast; field_simp; ring
++  choose n hn using hdiff
++  refine ⟨t', fun x => 2 ^ k * Z x + ∑ j, n j x, fun x => ?_⟩
++  have : 2 ^ k * θ * crossing N x - ∑ j, (t' j).value x - ((2 ^ k * Z x + ∑ j, n j x : ℤ) : ℝ)
+       = 2 ^ k * (θ * crossing N x - ∑ j, (t j).value x - Z x) := by
+-    push_cast; linear_combination (-1 : ℝ) * hs
+-  rw [e, abs_mul, abs_of_pos (by positivity)]
++    rw [mul_sub, mul_sub, Finset.mul_sum]; simp only [hn, Finset.sum_add_distrib]; push_cast; ring
++  rw [this, abs_mul, abs_of_pos (by positivity)]
+   exact mul_le_mul_of_nonneg_left (hZ x) (by positivity)
+ 
+-theorem RingIdentity.mono {N J : ℕ} {θ acc acc' : ℝ} (h : acc ≤ acc')
+-    (H : RingIdentity N J θ acc) : RingIdentity N J θ acc' :=
++theorem RingIdentity.mono {N J : ℕ} {θ acc acc' : ℝ} (h : acc ≤ acc') (H : RingIdentity N J θ acc) :
++    RingIdentity N J θ acc' :=
+   let ⟨t, Z, hZ⟩ := H; ⟨t, Z, fun x => (hZ x).trans h⟩
+ 
+ theorem NoRingIdentityHalf.weaken (H : NoRingIdentityHalf) : NoRingIdentity := by
+-  obtain ⟨δ, C, hδ, hN⟩ := H
+-  refine ⟨δ, C + 1, hδ, (hN.and_eventually (Filter.eventually_ge_atTop 1)).mono ?_⟩
+-  rintro N ⟨hN, h1⟩ J hJ hR
+-  set m := (C + 1) * N - 1
+-  have hM : (C + 1) * N = m + 1 := (Nat.sub_add_cancel (Nat.mul_pos (Nat.succ_pos C) h1)).symm
+-  have e : (2 : ℝ) ^ m * (1 / 2 ^ ((C + 1) * N)) = 1 / 2 := by rw [hM, pow_succ]; field_simp
+-  refine hN J hJ (e ▸ (hR.mul_two_pow m).mono ?_)
+-  rw [mul_one_div, div_le_div_iff₀ (by positivity) (by positivity), one_mul, ← pow_add]
+-  exact pow_le_pow_right₀ (by norm_num) (by nlinarith)
++  obtain ⟨δ, C, hδ, H⟩ := H
++  refine ⟨δ, C + 1, hδ, (H.and_eventually (Filter.eventually_ge_atTop 1)).mono ?_⟩
++  rintro N ⟨hN, h1⟩ J hJ hI
++  obtain ⟨k, hk⟩ : ∃ k, (C + 1) * N = k + 1 := ⟨(C + 1) * N - 1, by have : 1 ≤ (C + 1) * N := Nat.mul_pos (by omega) h1; omega⟩
++  have h2 := hI.mul_two_pow k
++  have e1 : (2 : ℝ) ^ k * (1 / 2 ^ ((C + 1) * N)) = 1 / 2 := by rw [hk, pow_succ]; field_simp
++  rw [e1] at h2
++  refine hN J hJ (h2.mono ?_)
++  have e2 : 2 * (C + 1) * N = k + (C * N + (N + 1)) := by nlinarith
++  rw [e2, pow_add, pow_add]
++  have : (1 : ℝ) ≤ 2 ^ (N + 1) := one_le_pow₀ (by norm_num)
++  rw [mul_one_div, div_le_div_iff₀ (by positivity) (by positivity)]
++  nlinarith [show (0 : ℝ) < 2 ^ k * 2 ^ (C * N) by positivity]
+ 
+ end AbcFoundations
+
+EXIT_CODE=0

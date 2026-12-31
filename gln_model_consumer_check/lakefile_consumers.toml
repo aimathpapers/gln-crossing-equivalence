@@ -1,0 +1,30 @@
+name = "gln"
+defaultTargets = ["s17_L0"]
+weakLeanArgs = ["-j4"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[lean_lib]]
+name = "Unification"
+leanOptions = [{name = "autoImplicit", value = false}]
+
+[[lean_lib]]
+name = "s3_L0"
+roots = ["GaussianModel"]
+globs = ["GaussianModel"]
+leanOptions = [{name = "autoImplicit", value = false}, {name = "linter.all", value = false}]
+
+[[lean_lib]]
+name = "s17_L0"
+roots = ["AbcConjecture", "AbelianVarieties"]
+globs = ["AbcConjecture", "AbelianVarieties"]
+leanOptions = [{name = "autoImplicit", value = false}, {name = "maxSynthPendingDepth", value = 3}, {name = "relaxedAutoImplicit", value = false}]
+
+[[lean_lib]]
+name = "s19_L1"
+roots = ["AbcConjecture.Preliminaries"]
+globs = ["AbcConjecture.Preliminaries"]
+leanOptions = [{name = "autoImplicit", value = true}, {name = "relaxedAutoImplicit", value = true}]

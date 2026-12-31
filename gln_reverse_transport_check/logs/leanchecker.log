@@ -1,0 +1,11 @@
+# COMPLETE REVERSE-TRANSPORT KERNEL REPLAY LOG
+# Timestamp (UTC): 2026-12-31T00:15:47Z
+# Lean: Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+# Command: lake -f lakefile_reverse.toml env leanchecker -v ReverseTransportCheck
+---
+replaying ReverseTransportCheck
+real 6.32
+user 1.59
+sys 4.70
+---
+EXIT_CODE=0

@@ -1,0 +1,18 @@
+# COMPLETE REAL-CONSUMER MODULE KERNEL REPLAY LOG
+# Timestamp (UTC): 2026-12-30T13:43:29Z
+# Lean: Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+---
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+replaying AbcConjecture.NumberFields.LiouvilleRule.Model
+real 13.67
+user 3.29
+sys 9.96
+EXIT_CODE_MODEL=0
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+replaying AbelianVarieties.PadicPeriodBound.HeightLimitLattices.ComplexReduction.DegreeExists
+real 11.54
+user 2.88
+sys 8.67
+EXIT_CODE_DEGREEEXISTS=0
+---
+EXIT_CODE=0

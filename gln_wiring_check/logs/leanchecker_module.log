@@ -1,0 +1,21 @@
+# COMPLETE MODULE-LEVEL KERNEL REPLAY LOG
+# Timestamp (UTC): 2026-12-30T12:41:51Z
+# Lean: Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+---
+replaying AbcConjecture.Foundations.DownstreamCheck
+real 11.41
+user 2.89
+sys 8.45
+EXIT_CODE_DOWNSTREAM=0
+replaying Unification.SeedEquivNoRing
+real 11.28
+user 3.01
+sys 8.25
+EXIT_CODE_TRANSPORT=0
+replaying GaussianModel.Foundations.PlanarCrossing.Main
+real 10.97
+user 2.77
+sys 8.17
+EXIT_CODE_SEED=0
+---
+EXIT_CODE=0

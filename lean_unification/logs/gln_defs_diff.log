@@ -1,0 +1,44 @@
+# COMPLETE VERBATIM DEFINITION DIFF LOG
+# Timestamp (UTC): 2026-12-30T12:38:13Z
+# gln commit: 9924a353b78b2920c20fdf585ae0e302d6206451
+---
+## [1] PlanarCrossing/Defs.lean vs Unification/Defs.lean lines 27-65
+--- /Users/jsavva/math_breakthroughs/sources/gln/GaussianModel/Foundations/PlanarCrossing/Defs.lean	2026-12-29 16:55:17
++++ /dev/fd/63	2026-12-30 04:38:13
+@@ -1,5 +1,3 @@
+-import Mathlib
+-
+ namespace GaussianFoundations.Seed
+ 
+ variable {ι : Type*}
+DIFF1_EXIT=1
+## [2] RingIdentity.lean (body lines 10-37) vs Unification/Defs.lean lines 69-96
+--- /dev/fd/63	2026-12-30 04:38:13
++++ /dev/fd/62	2026-12-30 04:38:13
+@@ -1,3 +1,4 @@
++namespace AbcFoundations
+ 
+ def crossing (N : ℕ) (x : Fin 4 → Fin (2 ^ N)) : ℤ :=
+   if x 0 = x 2 ∧ x 1 = x 3 then 1 else 0
+@@ -24,5 +25,4 @@
+   ∃ (δ : ℝ) (C : ℕ), 0 < δ ∧ ∃ᶠ N : ℕ in Filter.atTop, ∀ J : ℕ, (J : ℝ) ≤ 2 ^ (δ * N) →
+     ¬ RingIdentity N J (1 / 2) (1 / 2 ^ (C * N))
+ 
+-theorem RingIdentity.mul_two_pow {N J : ℕ} {θ acc : ℝ} (k : ℕ) (H : RingIdentity N J θ acc) :
+-    RingIdentity N J (2 ^ k * θ) (2 ^ k * acc) := by
++end AbcFoundations
+DIFF2_BODY_EXIT=1
+## [3] RatedStatements.lean (body lines 9-43) vs Unification/Defs.lean lines 100-134
+--- /dev/fd/63	2026-12-30 04:38:13
++++ /dev/fd/62	2026-12-30 04:38:13
+@@ -1,5 +1,7 @@
+ namespace AbcFoundations.Diagonal
+ 
++open Finset
++
+ abbrev F2 := ZMod 2
+ 
+ def NormalForm {X : Type} (a : X → ℤ) (Good : (X → ℤ) → Prop) (J lo hi acc z : ℕ) : Prop :=
+DIFF3_BODY_EXIT=1
+---
+EXIT_CODE=0

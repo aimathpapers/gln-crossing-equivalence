@@ -1,0 +1,20 @@
+# COMPLETE AXIOM AUDIT LOG
+# Timestamp (UTC): 2026-12-30T12:36:15Z
+# Host: Darwin MacBook-Air-3.localdomain 25.6.0 Darwin Kernel Version 25.6.0: Fri Jul 31 19:16:20 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T8142 arm64
+# Lean: Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+# Command: lake env lean Unification/AxiomCheck.lean
+---
+'GaussianFoundations.Seed.rounds_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussianFoundations.Seed.ofInt_mem_of_rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unification.not_ratedCrossingExpansion_of_seedClaim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unification.seedClaim_iff_noRingIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unification.seedClaim_iff_noModOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unification.noRingIdentity_iff_noModOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unification.hasModSpec4_implies_noModOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unification.modularFlat_refutes_at_b8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unification.modularFlat_not_modLe_at_b8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unification.modularFlat_implies_seedClaim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unification.modularFlat_implies_not_ratedCrossingExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unification.wq_flat_threshold_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+---
+EXIT_CODE=0

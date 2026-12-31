@@ -1,0 +1,14 @@
+# COMPLETE REAL-CONSUMER AXIOM AUDIT LOG
+# Timestamp (UTC): 2026-12-30T13:43:20Z
+# Lean: Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+# Command: lake -f lakefile_consumers.toml env lean AbcConjecture/NumberFields/LiouvilleRule/ConsumerAudit.lean
+---
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+'GaussianFoundations.Seed.claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Unification.seedClaim_iff_noRingIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcFoundations.Diagonal.noRingIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcFoundations.Diagonal.not_ratedCrossingExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbcNumberFields.G.modelExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeightLimitLattices.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+---
+EXIT_CODE=0
